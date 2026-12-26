@@ -1,0 +1,267 @@
+{
+  "definitions": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "type": "{T : Type u} → [Fintype T] → ℕ → ℕ → (Finset T → ℝ) → Prop",
+      "value": "fun {T : Type u} [Fintype T] (n s : ℕ) (q : Finset T → ℝ) =>\n  0 ≤\n    ∫ (t : ℝ) in 0..1,\n      ShapleyUnionGainReductionSharpConstant.availability q t * ((1 - t) ^ (n - s) - ↑s * (1 - t) ^ (n - 1))",
+      "value_typed": "fun {T : Type u} [Fintype T] (n s : ℕ) (q : Finset T → ℝ) =>\n  0 ≤\n    ∫ (t : ℝ) in 0..1,\n      ShapleyUnionGainReductionSharpConstant.availability q t * ((1 - t) ^ (n - s) - (↑s : ℝ) * (1 - t) ^ (n - 1))"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.IsConcaveTech",
+      "type": "ℕ → (ℕ → ℝ) → Prop",
+      "value": "fun (n : ℕ) (f : ℕ → ℝ) =>\n  f 0 = 0 ∧ (∀ (k : ℕ), k + 1 ≤ n → f k ≤ f (k + 1)) ∧ ∀ (k : ℕ), k + 2 ≤ n → f (k + 2) - f (k + 1) ≤ f (k + 1) - f k"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+      "type": "{T : Type u} → (Finset T → ℝ) → Prop",
+      "value": "fun {T : Type u} (q : Finset T → ℝ) => (∀ (B : Finset T), 0 ≤ q B) ∧ ∀ (B B' : Finset T), B ⊆ B' → q B ≤ q B'"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.IsSubmodular",
+      "type": "{T : Type u} → [DecidableEq T] → (Finset T → ℝ) → Prop",
+      "value": "fun {T : Type u} [DecidableEq T] (q : Finset T → ℝ) => ∀ (B B' : Finset T), q (B ∪ B') + q (B ∩ B') ≤ q B + q B'"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.MarginalSumBound",
+      "type": "{T : Type u} → [DecidableEq T] → ℝ → (Finset T → ℝ) → Prop",
+      "value": "fun {T : Type u} [DecidableEq T] (κ : ℝ) (q : Finset T → ℝ) =>\n  ∀ (B : Finset T), ∑ i ∈ B, (q B - q (B.erase i)) ≤ κ * q B"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.anyFirm",
+      "type": "{T : Type u} → Finset T → ℝ",
+      "value": "fun {T : Type u} (B : Finset T) => if B.card = 0 then 0 else 1"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.availability",
+      "type": "{T : Type u} → [Fintype T] → (Finset T → ℝ) → ℝ → ℝ",
+      "value": "fun {T : Type u} [Fintype T] (q : Finset T → ℝ) (t : ℝ) =>\n  ∑ B : Finset T, q B * t ^ B.card * (1 - t) ^ (Fintype.card T - B.card)"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.before",
+      "type": "{N : Type u} → [inst : Fintype N] → N ≃ Fin (Fintype.card N) → N → Finset N",
+      "value": "fun {N : Type u} [Fintype N] (σ : N ≃ Fin (Fintype.card N)) (i : N) => {j : N | σ j < σ i}",
+      "value_typed": "fun {N : Type u} [Fintype N] (σ : N ≃ Fin (Fintype.card N)) (i : N) =>\n  {j : N | (σ : N → Fin (Fintype.card N)) j < (σ : N → Fin (Fintype.card N)) i}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.gain",
+      "type": "{T : Type u} → [Fintype T] → [DecidableEq T] → ℕ → ℕ → (Finset T → ℝ) → (ℕ → ℝ) → ℝ",
+      "value": "fun {T : Type u} [Fintype T] [DecidableEq T] (n s : ℕ) (q : Finset T → ℝ) (f : ℕ → ℝ) =>\n  ShapleyUnionGainReductionSharpConstant.unionValue n s q f -\n    ↑s * ShapleyUnionGainReductionSharpConstant.workerValue n q f",
+      "value_typed": "fun {T : Type u} [Fintype T] [DecidableEq T] (n s : ℕ) (q : Finset T → ℝ) (f : ℕ → ℝ) =>\n  ShapleyUnionGainReductionSharpConstant.unionValue n s q f -\n    (↑s : ℝ) * ShapleyUnionGainReductionSharpConstant.workerValue n q f"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.shapley",
+      "type": "{N : Type u} → [Fintype N] → [DecidableEq N] → (Finset N → ℝ) → N → ℝ",
+      "value": "fun {N : Type u} [Fintype N] [DecidableEq N] (v : Finset N → ℝ) (i : N) =>\n  (∑ σ : N ≃ Fin (Fintype.card N),\n      (v (insert i (ShapleyUnionGainReductionSharpConstant.before σ i)) -\n        v (ShapleyUnionGainReductionSharpConstant.before σ i))) /\n    ↑(Fintype.card (N ≃ Fin (Fintype.card N)))",
+      "value_typed": "fun {N : Type u} [Fintype N] [DecidableEq N] (v : Finset N → ℝ) (i : N) =>\n  (∑ σ : N ≃ Fin (Fintype.card N),\n      (v (insert i (ShapleyUnionGainReductionSharpConstant.before σ i)) -\n        v (ShapleyUnionGainReductionSharpConstant.before σ i))) /\n    (↑(Fintype.card (N ≃ Fin (Fintype.card N))) : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.threshold",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (m k : ℕ) => ↑(min k m)",
+      "value_typed": "fun (m k : ℕ) => (↑(min k m) : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.unionValue",
+      "type": "{T : Type u} → [Fintype T] → [DecidableEq T] → ℕ → ℕ → (Finset T → ℝ) → (ℕ → ℝ) → ℝ",
+      "value": "fun {T : Type u} [Fintype T] [DecidableEq T] (n s : ℕ) (q : Finset T → ℝ) (f : ℕ → ℝ) =>\n  ShapleyUnionGainReductionSharpConstant.shapley\n    (ShapleyUnionGainReductionSharpConstant.worth\n      (fun (x : Option (Fin (n - s))) => x.elim s fun (x : Fin (n - s)) => 1) q f)\n    (Sum.inl none)"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.workerValue",
+      "type": "{T : Type u} → [Fintype T] → [DecidableEq T] → ℕ → (Finset T → ℝ) → (ℕ → ℝ) → ℝ",
+      "value": "fun {T : Type u} [Fintype T] [DecidableEq T] (n : ℕ) (q : Finset T → ℝ) (f : ℕ → ℝ) =>\n  if h : 0 < n then\n    ShapleyUnionGainReductionSharpConstant.shapley\n      (ShapleyUnionGainReductionSharpConstant.worth (fun (x : Fin n) => 1) q f) (Sum.inl ⟨0, h⟩)\n  else 0"
+    },
+    {
+      "kind": "def",
+      "name": "ShapleyUnionGainReductionSharpConstant.worth",
+      "type": "{L : Type} → {T : Type u} → (L → ℕ) → (Finset T → ℝ) → (ℕ → ℝ) → Finset (L ⊕ T) → ℝ",
+      "value": "fun {L : Type} {T : Type u} (w : L → ℕ) (q : Finset T → ℝ) (f : ℕ → ℝ) (S : Finset (L ⊕ T)) =>\n  f (∑ i ∈ S.toLeft, w i) * q S.toRight"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.availability",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_two",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.one_function_union_test",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.shapley",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.unionValue",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.union_size_bound",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+      "statement": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T], 1 ≤ Fintype.card T → ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone ShapleyUnionGainReductionSharpConstant.anyFirm ∧ ShapleyUnionGainReductionSharpConstant.IsSubmodular ShapleyUnionGainReductionSharpConstant.anyFirm ∧ (∀ (t : ℝ), ShapleyUnionGainReductionSharpConstant.availability ShapleyUnionGainReductionSharpConstant.anyFirm t = 1 - (1 - t) ^ Fintype.card T) ∧ (∀ (n s : ℕ), 2 ≤ s → s ≤ n → ShapleyUnionGainReductionSharpConstant.gain n s ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = ↑(Fintype.card T) / ((↑(n - s) + 1) * (↑(n - s) + ↑(Fintype.card T) + 1)) - ↑s * ↑(Fintype.card T) / (↑n * (↑n + ↑(Fintype.card T)))) ∧ ∀ (r : ℕ), 1 ≤ r → ShapleyUnionGainReductionSharpConstant.gain (r * (r + Fintype.card T + 1)) (r * (r + Fintype.card T)) ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = 0",
+      "statement_sha256": "6074093a9c24db731085e86fd401d7d406eab97e2de7a28d8f4b21eb7d6e765a",
+      "statement_typed": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T], 1 ≤ Fintype.card T → ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone ShapleyUnionGainReductionSharpConstant.anyFirm ∧ ShapleyUnionGainReductionSharpConstant.IsSubmodular ShapleyUnionGainReductionSharpConstant.anyFirm ∧ (∀ (t : ℝ), ShapleyUnionGainReductionSharpConstant.availability ShapleyUnionGainReductionSharpConstant.anyFirm t = 1 - (1 - t) ^ Fintype.card T) ∧ (∀ (n s : ℕ), 2 ≤ s → s ≤ n → ShapleyUnionGainReductionSharpConstant.gain n s ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = (↑(Fintype.card T) : ℝ) / (((↑(n - s) : ℝ) + 1) * ((↑(n - s) : ℝ) + (↑(Fintype.card T) : ℝ) + 1)) - (↑s : ℝ) * (↑(Fintype.card T) : ℝ) / ((↑n : ℝ) * ((↑n : ℝ) + (↑(Fintype.card T) : ℝ)))) ∧ ∀ (r : ℕ), 1 ≤ r → ShapleyUnionGainReductionSharpConstant.gain (r * (r + Fintype.card T + 1)) (r * (r + Fintype.card T)) ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = 0"
+    },
+    {
+      "name": "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible",
+      "statement": "∀ (κ : ℝ), 1 < κ → ∃ (N : ℕ) (q : Finset (Fin N) → ℝ) (n : ℕ) (s : ℕ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q ∧ ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ q ∧ 3 ≤ n ∧ 2 ≤ s ∧ s + 1 ≤ n ∧ 0 < ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 2) < 0",
+      "statement_sha256": "2d2c422744a969eba7aa8983f9e1dca27365bdb54b9e306770d4b4553702849a"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves",
+      "statement": "(ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun (B : Finset (Fin 400)) => ↑(min B.card 30) ^ (3 / 2)) ∧ (ShapleyUnionGainReductionSharpConstant.MarginalSumBound (3 / 2) fun (B : Finset (Fin 400)) => ↑(min B.card 30) ^ (3 / 2)) ∧ 0.349402 ≤ ShapleyUnionGainReductionSharpConstant.gain 60 55 (fun (B : Finset (Fin 400)) => ↑(min B.card 30) ^ (3 / 2)) (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ ShapleyUnionGainReductionSharpConstant.gain 60 55 (fun (B : Finset (Fin 400)) => ↑(min B.card 30) ^ (3 / 2)) (ShapleyUnionGainReductionSharpConstant.threshold 2) ≤ -0.205594",
+      "statement_sha256": "f0be9aa0a8771bc2c5dddf2fa78c90ff930a993ff857e3730c4142037bfeeba3",
+      "statement_typed": "(ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun (B : Finset (Fin 400)) => (↑(min B.card 30) : ℝ) ^ (3 / 2)) ∧ (ShapleyUnionGainReductionSharpConstant.MarginalSumBound (3 / 2) fun (B : Finset (Fin 400)) => (↑(min B.card 30) : ℝ) ^ (3 / 2)) ∧ 0.349402 ≤ ShapleyUnionGainReductionSharpConstant.gain 60 55 (fun (B : Finset (Fin 400)) => (↑(min B.card 30) : ℝ) ^ (3 / 2)) (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ ShapleyUnionGainReductionSharpConstant.gain 60 55 (fun (B : Finset (Fin 400)) => (↑(min B.card 30) : ℝ) ^ (3 / 2)) (ShapleyUnionGainReductionSharpConstant.threshold 2) ≤ -0.205594"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ShapleyUnionGainReductionSharpConstant.explicit_game_two",
+      "statement": "(ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) ∧ (ShapleyUnionGainReductionSharpConstant.MarginalSumBound 2 fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) ∧ 0 < ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ |ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 1) - 0.153216| < 1 / 10 ^ 6 ∧ ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 2) < 0 ∧ |ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 2) - -2.441295| < 1 / 10 ^ 6",
+      "statement_sha256": "c74154c8209c83828bfd49841eef92639d73aefe58889606a6ef829673b79627",
+      "statement_typed": "(ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun (B : Finset (Fin 235)) => (↑(min B.card 20) : ℝ) ^ 2) ∧ (ShapleyUnionGainReductionSharpConstant.MarginalSumBound 2 fun (B : Finset (Fin 235)) => (↑(min B.card 20) : ℝ) ^ 2) ∧ 0 < ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => (↑(min B.card 20) : ℝ) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ |ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => (↑(min B.card 20) : ℝ) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 1) - 0.153216| < 1 / 10 ^ 6 ∧ ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => (↑(min B.card 20) : ℝ) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 2) < 0 ∧ |ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => (↑(min B.card 20) : ℝ) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 2) - -2.441295| < 1 / 10 ^ 6"
+    },
+    {
+      "name": "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg",
+      "statement": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ∀ (n : ℕ), 2 ≤ n → ∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n n q f",
+      "statement_sha256": "ff8ebef5d9d62d5f9f649ca71c6a41bd3ad13791bf43566d669e7dd2f305e9cb"
+    },
+    {
+      "name": "ShapleyUnionGainReductionSharpConstant.one_function_union_test",
+      "statement": "(∀ (T : Type u) [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) ↔ 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)) ∧ (0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ↔ ShapleyUnionGainReductionSharpConstant.IntegralTest n s q) ∧ ((∃ (B : Finset T), q B ≠ 0) → s < n → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) → (n - s) * (n - s + 1) ≤ s)) ∧ (∀ (T : Type u) [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.IsSubmodular q → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) ↔ 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)) ∧ (0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ↔ ShapleyUnionGainReductionSharpConstant.IntegralTest n s q)) ∧ ∀ (κ : ℝ), 1 < κ → ∃ (N : ℕ) (q : Finset (Fin N) → ℝ) (n : ℕ) (s : ℕ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q ∧ ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ q ∧ 3 ≤ n ∧ 2 ≤ s ∧ s + 1 ≤ n ∧ 0 < ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 2) < 0",
+      "statement_sha256": "6c22517dee8a39ff46c0579f62d75e74d5a21e4c3b92a538eca4efa21bc6fbc2"
+    },
+    {
+      "name": "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff",
+      "statement": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T], 1 ≤ Fintype.card T → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s ShapleyUnionGainReductionSharpConstant.anyFirm f) ↔ (n - s) * (n - s + Fintype.card T + 1) ≤ n)",
+      "statement_sha256": "695f27a7ff23ba6f49181f2e64a27761744a54ec9ff5cee47c4466cf5bb2dc98"
+    },
+    {
+      "name": "ShapleyUnionGainReductionSharpConstant.safe_union_succ",
+      "statement": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q → ∀ (n s : ℕ), 2 ≤ s → s < n → (∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) → ∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n (s + 1) q f",
+      "statement_sha256": "4c6ff210fa8a18bf1f4c1cbfce6ac0715e722af94c8ca1161d6d68ddf6a038cf"
+    },
+    {
+      "name": "ShapleyUnionGainReductionSharpConstant.union_gain_iff",
+      "statement": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) ↔ 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)) ∧ (0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ↔ ShapleyUnionGainReductionSharpConstant.IntegralTest n s q)",
+      "statement_sha256": "34a1d801ec0c04f70ecef0016ebaccee08a4cca8d7d3418a280857b2215b881e"
+    },
+    {
+      "name": "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular",
+      "statement": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.IsSubmodular q → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q ∧ ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) ↔ 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)) ∧ (0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ↔ ShapleyUnionGainReductionSharpConstant.IntegralTest n s q)",
+      "statement_sha256": "6a6d336d529c7fac3a51f4be21f28bfc53f5b466d11f2b9887df22a8ae27ba0d"
+    },
+    {
+      "name": "ShapleyUnionGainReductionSharpConstant.union_size_bound",
+      "statement": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q → (∃ (B : Finset T), q B ≠ 0) → ∀ (n s : ℕ), 2 ≤ s → s < n → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) → (n - s) * (n - s + 1) ≤ s",
+      "statement_sha256": "f39bcba5743dcc77731a78227a4189cc1944556f545d19e51c16dd63f0aa5042"
+    }
+  ]
+}

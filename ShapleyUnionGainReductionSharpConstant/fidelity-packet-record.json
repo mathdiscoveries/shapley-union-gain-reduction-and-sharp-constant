@@ -1,0 +1,134 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "63ffc0fe86c322523878a159614272f5c83cac59d8def40c1832a1c15dc37ad2",
+    "lake-manifest.json": "d13eba6ce7583e73571455e894fc41ee2e3ea1d80e97928b408e903509f65c20",
+    "lakefile.toml": "f4ad44e7a63ef04c19eee2ac1509d93b6f2370c6902635635a119dbca8c1bb1f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "5a20d53087f6824020a7ff11302f56ed6dca5913f0861bbbe891265ba6de45e8",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.availability",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_two",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.one_function_union_test",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.shapley",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.unionValue",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ShapleyUnionGainReductionSharpConstant.union_size_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": "∃ (T : Type u) (inst : Fintype T) (inst_1 : DecidableEq T) (_ : 1 ≤ Fintype.card T), True",
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": "∃ (κ : ℝ) (_ : 1 < κ), True",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": "True",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": "True",
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": "∃ (T : Type u) (inst : Fintype T) (inst : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (n : ℕ) (_ : 2 ≤ n) (f : ℕ → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f), True",
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": "True",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": "∃ (T : Type u) (inst : Fintype T) (inst_1 : DecidableEq T) (_ : 1 ≤ Fintype.card T) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": "∃ (T : Type u) (inst : Fintype T) (inst_1 : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s < n) (_ : ∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) (f : ℕ → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f), True",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": "∃ (T : Type u) (inst : Fintype T) (inst : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": "∃ (T : Type u) (inst : Fintype T) (inst : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.IsSubmodular q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True",
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": "∃ (T : Type u) (inst : Fintype T) (inst_1 : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (_ : ∃ (B : Finset T), q B ≠ 0) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s < n) (_ : 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": "6074093a9c24db731085e86fd401d7d406eab97e2de7a28d8f4b21eb7d6e765a",
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": "2d2c422744a969eba7aa8983f9e1dca27365bdb54b9e306770d4b4553702849a",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": "f0be9aa0a8771bc2c5dddf2fa78c90ff930a993ff857e3730c4142037bfeeba3",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": "c74154c8209c83828bfd49841eef92639d73aefe58889606a6ef829673b79627",
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": "ff8ebef5d9d62d5f9f649ca71c6a41bd3ad13791bf43566d669e7dd2f305e9cb",
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": "6c22517dee8a39ff46c0579f62d75e74d5a21e4c3b92a538eca4efa21bc6fbc2",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": "695f27a7ff23ba6f49181f2e64a27761744a54ec9ff5cee47c4466cf5bb2dc98",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": "4c6ff210fa8a18bf1f4c1cbfce6ac0715e722af94c8ca1161d6d68ddf6a038cf",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": "34a1d801ec0c04f70ecef0016ebaccee08a4cca8d7d3418a280857b2215b881e",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": "6a6d336d529c7fac3a51f4be21f28bfc53f5b466d11f2b9887df22a8ae27ba0d",
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": "f39bcba5743dcc77731a78227a4189cc1944556f545d19e51c16dd63f0aa5042"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "ShapleyUnionGainReductionSharpConstant"
+}

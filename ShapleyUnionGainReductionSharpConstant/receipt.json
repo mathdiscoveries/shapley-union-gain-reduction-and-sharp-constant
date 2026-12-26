@@ -1,0 +1,2318 @@
+{
+  "status": "PASS",
+  "verify_file": "ShapleyUnionGainReductionSharpConstant/Verify.lean",
+  "declarations_verified": 140,
+  "axioms_stdout_sha256": "c9999d1c269fd262bcf5b99547eaa9692a454a995cf5e7e2ff52014c9296103c",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "details": [
+        "intervalIntegral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 125,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "snippet": "0 ≤ ∫ t in (0 : ℝ)..1, availability q t * ((1 - t) ^ (n - s) - (s : ℝ) * (1 - t) ^ (n - 1))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 96,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.IsConcaveTech",
+      "snippet": "∀ k, k + 2 ≤ n → f (k + 2) - f (k + 1) ≤ f (k + 1) - f k",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.availability",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 226,
+      "kind": "division_operator",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+      "snippet": "(Fintype.card T : ℝ) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 223,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+      "snippet": "(∀ t : ℝ, availability (anyFirm : Finset T → ℝ) t = 1 - (1 - t) ^ Fintype.card T) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 262,
+      "kind": "division_operator",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves",
+      "snippet": "IsNonnegMonotone (fun B : Finset (Fin 400) => ((min B.card 30 : ℕ) : ℝ) ^ (3 / 2 : ℝ)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_two",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 87,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.gain",
+      "snippet": "unionValue n s q f - (s : ℝ) * workerValue n q f",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.one_function_union_test",
+      "snippet": "((∃ B, q B ≠ 0) → s < n → 0 ≤ gain n s q (threshold 1) → (n - s) * (n - s + 1) ≤ s)) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 240,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff",
+      "snippet": "(n - s) * (n - s + Fintype.card T + 1) ≤ n",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 58,
+      "kind": "division_operator",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.shapley",
+      "snippet": "(∑ σ : N ≃ Fin (Fintype.card N), (v (insert i (before σ i)) - v (before σ i))) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 58,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.shapley",
+      "snippet": "(∑ σ : N ≃ Fin (Fintype.card N), (v (insert i (before σ i)) - v (before σ i))) /",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 82,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.unionValue",
+      "snippet": "shapley (worth (fun x : Option (Fin (n - s)) => x.elim s fun _ => 1) q f) (Sum.inl none)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 174,
+      "kind": "nat_truncating_sub",
+      "declaration": "ShapleyUnionGainReductionSharpConstant.union_size_bound",
+      "snippet": "(hsn : s < n) (hgain : 0 ≤ gain n s q (threshold 1)) : (n - s) * (n - s + 1) ≤ s",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 11,
+    "exact_lean_claims": 11,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 11,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_empty": "Ne (ShapleyUnionGainReductionSharpConstant.anyFirm Finset.instEmptyCollection.emptyCollection) 1",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_univ": "Eq (ShapleyUnionGainReductionSharpConstant.anyFirm Finset.univ) 1",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.availability_no_players": "∀ (t : Real), Eq (ShapleyUnionGainReductionSharpConstant.availability (fun x => 1) t) 1",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm": "∀ (t : Real),   Eq (ShapleyUnionGainReductionSharpConstant.availability ShapleyUnionGainReductionSharpConstant.anyFirm t) t",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm_ne": "Ne (ShapleyUnionGainReductionSharpConstant.availability ShapleyUnionGainReductionSharpConstant.anyFirm (1 / 2)) 1",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.before_one": "Eq (ShapleyUnionGainReductionSharpConstant.before (finCongr ⋯) 1) (Finset.instSingleton.singleton 0)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.competing_firms_gain_nonvacuous": "Exists fun T => Exists fun x => Exists fun x_1 => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.constant_one_best_possible_nonvacuous": "Exists fun κ => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.full_union_gain_nonneg_nonvacuous": "Exists fun T =>   Exists fun x =>     Exists fun x => Exists fun q => Exists fun x => Exists fun n => Exists fun x => Exists fun f => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three": "Eq   (ShapleyUnionGainReductionSharpConstant.gain 3 2 ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 1))   0",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms": "Eq   (ShapleyUnionGainReductionSharpConstant.gain 3 2 ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 1))   (Real.instNeg.neg (1 / 60))",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms_neg": "Not   (Real.instLE.le 0     (ShapleyUnionGainReductionSharpConstant.gain 3 2 ShapleyUnionGainReductionSharpConstant.anyFirm       (ShapleyUnionGainReductionSharpConstant.threshold 1)))",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.gain_two": "Eq   (ShapleyUnionGainReductionSharpConstant.gain 2 2 ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 1))   (1 / 6)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.integralTest_two": "ShapleyUnionGainReductionSharpConstant.IntegralTest 2 2 ShapleyUnionGainReductionSharpConstant.anyFirm",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.isConcaveTech_linear": "ShapleyUnionGainReductionSharpConstant.IsConcaveTech 4 fun k => k.cast",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.isNonnegMonotone_anyFirm": "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone ShapleyUnionGainReductionSharpConstant.anyFirm",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.isSubmodular_anyFirm": "ShapleyUnionGainReductionSharpConstant.IsSubmodular ShapleyUnionGainReductionSharpConstant.anyFirm",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.marginalSumBound_two": "ShapleyUnionGainReductionSharpConstant.MarginalSumBound 2 fun B => ite (Eq B.card 2) 1 0",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_integralTest_three": "Not (ShapleyUnionGainReductionSharpConstant.IntegralTest 3 2 fun x => 1)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_decreasing": "Not (ShapleyUnionGainReductionSharpConstant.IsConcaveTech 1 fun k => Real.instNeg.neg k.cast)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_square": "Not (ShapleyUnionGainReductionSharpConstant.IsConcaveTech 2 fun k => instHPow.hPow k.cast 2)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_isNonnegMonotone": "Not (ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun B => ite (Eq B.card 0) 1 0)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_isSubmodular": "Not (ShapleyUnionGainReductionSharpConstant.IsSubmodular fun B => ite (Eq B.card 2) 1 0)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_marginalSumBound_one": "Not (ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 fun B => ite (Eq B.card 2) 1 0)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_mem_before": "Not (SetLike.instMembership.mem (ShapleyUnionGainReductionSharpConstant.before (finCongr ⋯) 1) 1)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_competing_firms_iff_nonvacuous": "Exists fun T =>   Exists fun x => Exists fun x_1 => Exists fun x => Exists fun n => Exists fun s => Exists fun x => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_succ_nonvacuous": "Exists fun T =>   Exists fun x =>     Exists fun x_1 =>       Exists fun q =>         Exists fun x_2 =>           Exists fun x_3 =>             Exists fun n =>               Exists fun s => Exists fun x_4 => Exists fun x_5 => Exists fun x => Exists fun f => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity": "Eq (ShapleyUnionGainReductionSharpConstant.shapley (fun S => (ite (Eq S.card 2) 1 0).cast) 0) (1 / 2)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity_ne": "Ne (ShapleyUnionGainReductionSharpConstant.shapley (fun S => (ite (Eq S.card 2) 1 0).cast) 0) 1",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_above": "Eq (ShapleyUnionGainReductionSharpConstant.threshold 2 5) 2",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_below": "Ne (ShapleyUnionGainReductionSharpConstant.threshold 2 1) 2",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_isConcaveTech_nonvacuous": "Exists fun n => Exists fun m => Exists fun x => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two": "Eq   (ShapleyUnionGainReductionSharpConstant.unionValue 2 2 ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 1))   (1 / 2)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two_ne": "Ne   (ShapleyUnionGainReductionSharpConstant.unionValue 2 2 ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 1))   (1 / 3)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_nonvacuous": "Exists fun T =>   Exists fun x =>     Exists fun x =>       Exists fun q =>         Exists fun x_1 => Exists fun x => Exists fun n => Exists fun s => Exists fun x => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_of_submodular_nonvacuous": "Exists fun T =>   Exists fun x =>     Exists fun x =>       Exists fun q =>         Exists fun x_1 => Exists fun x => Exists fun n => Exists fun s => Exists fun x => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.union_size_bound_nonvacuous": "Exists fun T =>   Exists fun x =>     Exists fun x_1 =>       Exists fun q =>         Exists fun x_2 =>           Exists fun x_3 =>             Exists fun x_4 => Exists fun n => Exists fun s => Exists fun x_5 => Exists fun x_6 => Exists fun x => True",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two": "Eq   (ShapleyUnionGainReductionSharpConstant.workerValue 2 ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 1))   (1 / 6)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_ne": "Ne   (ShapleyUnionGainReductionSharpConstant.workerValue 2 ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 1))   (1 / 2)",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_other": "Eq   (ShapleyUnionGainReductionSharpConstant.shapley     (ShapleyUnionGainReductionSharpConstant.worth (fun x => 1) ShapleyUnionGainReductionSharpConstant.anyFirm       (ShapleyUnionGainReductionSharpConstant.threshold 1))     (Sum.inl 1))   (ShapleyUnionGainReductionSharpConstant.workerValue 2 ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 1))",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.worth_all": "Eq   (ShapleyUnionGainReductionSharpConstant.worth (fun x => x.elim 2 fun x => 1)     ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 3) Finset.univ)   3",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.worth_no_firm": "Ne   (ShapleyUnionGainReductionSharpConstant.worth (fun x => 1) ShapleyUnionGainReductionSharpConstant.anyFirm     (ShapleyUnionGainReductionSharpConstant.threshold 2)     (Finset.instInsert.insert (Sum.inl 0) (Finset.instSingleton.singleton (Sum.inl 1))))   2",
+      "ShapleyUnionGainReductionSharpConstant.abs_rpow_sub_powTable_le": "∀ (k : Nat),   instLENat.le k 30 →     Real.instLE.le       (abs         (instHSub.hSub (instHPow.hPow k.cast (3 / 2))           (instHDiv.hDiv (ShapleyUnionGainReductionSharpConstant.powTable k).cast (instHPow.hPow 10 10))))       (instHDiv.hDiv 1 (instHPow.hPow 10 10))",
+      "ShapleyUnionGainReductionSharpConstant.abs_sum_sub_le": "∀ (N : Nat) (c : Nat → Rat),   Real.instLE.le     (abs       (instHSub.hSub         ((Finset.range N).sum fun j => instHMul.hMul (instHPow.hPow (instMinNat.min j 30).cast (3 / 2)) (c j).cast)         ((Finset.range N).sum fun j =>             instHMul.hMul               (instHDiv.hDiv (ShapleyUnionGainReductionSharpConstant.powTable (instMinNat.min j 30)).cast                 (instHPow.hPow 10 10))               (c j)).cast))     ((Finset.range N).sum fun j => instHMul.hMul (instHDiv.hDiv 1 (instHPow.hPow 10 10)) (abs (c j))).cast",
+      "ShapleyUnionGainReductionSharpConstant.anyFirm_eq_constFromTwo": "∀ {T : Type u},   Eq ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.constFromTwo 1 0 1)",
+      "ShapleyUnionGainReductionSharpConstant.anyFirm_isNonnegMonotone": "∀ {T : Type u}, ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone ShapleyUnionGainReductionSharpConstant.anyFirm",
+      "ShapleyUnionGainReductionSharpConstant.anyFirm_isSubmodular": "∀ {T : Type u} [inst : DecidableEq T],   ShapleyUnionGainReductionSharpConstant.IsSubmodular ShapleyUnionGainReductionSharpConstant.anyFirm",
+      "ShapleyUnionGainReductionSharpConstant.anyFirm_marginalSumBound": "∀ {T : Type u} [inst : DecidableEq T],   ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 ShapleyUnionGainReductionSharpConstant.anyFirm",
+      "ShapleyUnionGainReductionSharpConstant.availabilityDeriv_nonneg": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ∀ {t : Real},       Real.instLE.le 0 t →         Real.instLE.le t 1 → Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.availabilityDeriv q t)",
+      "ShapleyUnionGainReductionSharpConstant.availability_card": "∀ {T : Type u} [inst : Fintype T] (φ : Nat → Real) (t : Real),   Eq (ShapleyUnionGainReductionSharpConstant.availability (fun B => φ B.card) t)     ((Finset.range (instHAdd.hAdd (Fintype.card T) 1)).sum fun j =>       instHMul.hMul (φ j)         (instHMul.hMul ((Fintype.card T).choose j).cast           (instHMul.hMul (instHPow.hPow t j) (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub (Fintype.card T) j)))))",
+      "ShapleyUnionGainReductionSharpConstant.availability_constFromTwo": "∀ {T : Type u} [inst : Fintype T],   instLENat.le 1 (Fintype.card T) →     ∀ (a b c t : Real),       Eq         (ShapleyUnionGainReductionSharpConstant.availability (ShapleyUnionGainReductionSharpConstant.constFromTwo a b c)           t)         (instHSub.hSub (instHSub.hSub c (instHMul.hMul a (instHPow.hPow (instHSub.hSub 1 t) (Fintype.card T))))           (instHMul.hMul (instHMul.hMul b (Fintype.card T).cast)             (instHMul.hMul t (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub (Fintype.card T) 1)))))",
+      "ShapleyUnionGainReductionSharpConstant.availability_nonneg": "∀ {T : Type u} [inst : Fintype T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ∀ {t : Real},       Real.instLE.le 0 t →         Real.instLE.le t 1 → Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.availability q t)",
+      "ShapleyUnionGainReductionSharpConstant.card_before": "∀ {N : Type u} [inst : Fintype N] (σ : Equiv N (Fin (Fintype.card N))) (i : N),   Eq (ShapleyUnionGainReductionSharpConstant.before σ i).card (EquivLike.toFunLike.coe σ i).val",
+      "ShapleyUnionGainReductionSharpConstant.card_orders_before": "∀ {N : Type u} [inst : Fintype N] [inst_1 : DecidableEq N] (S : Finset N) {i : N},   Not (SetLike.instMembership.mem S i) →     Eq (Finset.filter (fun σ => Eq (ShapleyUnionGainReductionSharpConstant.before σ i) S) Finset.univ).card       (instHMul.hMul S.card.factorial (instHSub.hSub (instHSub.hSub (Fintype.card N) 1) S.card).factorial)",
+      "ShapleyUnionGainReductionSharpConstant.card_orders_before_eq": "∀ {N : Type u} [inst : Fintype N] [inst_1 : DecidableEq N] (S : Finset N) {i j : N},   Not (SetLike.instMembership.mem S i) →     Not (SetLike.instMembership.mem S j) →       Eq (Finset.filter (fun σ => Eq (ShapleyUnionGainReductionSharpConstant.before σ i) S) Finset.univ).card         (Finset.filter (fun σ => Eq (ShapleyUnionGainReductionSharpConstant.before σ j) S) Finset.univ).card",
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T],   instLENat.le 1 (Fintype.card T) →     And (ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone ShapleyUnionGainReductionSharpConstant.anyFirm)       (And (ShapleyUnionGainReductionSharpConstant.IsSubmodular ShapleyUnionGainReductionSharpConstant.anyFirm)         (And           (∀ (t : Real),             Eq (ShapleyUnionGainReductionSharpConstant.availability ShapleyUnionGainReductionSharpConstant.anyFirm t)               (instHSub.hSub 1 (instHPow.hPow (instHSub.hSub 1 t) (Fintype.card T))))           (And             (∀ (n s : Nat),               instLENat.le 2 s →                 instLENat.le s n →                   Eq                     (ShapleyUnionGainReductionSharpConstant.gain n s ShapleyUnionGainReductionSharpConstant.anyFirm                       (ShapleyUnionGainReductionSharpConstant.threshold 1))                     (instHSub.hSub                       (instHDiv.hDiv (Fintype.card T).cast                         (instHMul.hMul (instHAdd.hAdd (instHSub.hSub n s).cast 1)                           (instHAdd.hAdd (instHAdd.hAdd (instHSub.hSub n s).cast (Fintype.card T).cast) 1)))                       (instHDiv.hDiv (instHMul.hMul s.cast (Fintype.card T).cast)                         (instHMul.hMul n.cast (instHAdd.hAdd n.cast (Fintype.card T).cast)))))             (∀ (r : Nat),               instLENat.le 1 r →                 Eq                   (ShapleyUnionGainReductionSharpConstant.gain                     (instHMul.hMul r (instHAdd.hAdd (instHAdd.hAdd r (Fintype.card T)) 1))                     (instHMul.hMul r (instHAdd.hAdd r (Fintype.card T))) ShapleyUnionGainReductionSharpConstant.anyFirm                     (ShapleyUnionGainReductionSharpConstant.threshold 1))                   0))))",
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": "∀ (κ : Real),   Real.instLT.lt 1 κ →     Exists fun N =>       Exists fun q =>         Exists fun n =>           Exists fun s =>             And (ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q)               (And (ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ q)                 (And (instLENat.le 3 n)                   (And (instLENat.le 2 s)                     (And (instLENat.le (instHAdd.hAdd s 1) n)                       (And                         (Real.instLT.lt 0                           (ShapleyUnionGainReductionSharpConstant.gain n s q                             (ShapleyUnionGainReductionSharpConstant.threshold 1)))                         (Real.instLT.lt                           (ShapleyUnionGainReductionSharpConstant.gain n s q                             (ShapleyUnionGainReductionSharpConstant.threshold 2))                           0))))))",
+      "ShapleyUnionGainReductionSharpConstant.continuous_availability": "∀ {T : Type u} [inst : Fintype T] (q : Finset T → Real),   Continuous (ShapleyUnionGainReductionSharpConstant.availability q)",
+      "ShapleyUnionGainReductionSharpConstant.continuous_availabilityDeriv": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   Continuous (ShapleyUnionGainReductionSharpConstant.availabilityDeriv q)",
+      "ShapleyUnionGainReductionSharpConstant.exists_gain_sign_change": "∀ (κ : Real),   Real.instLT.lt 1 κ →     Exists fun N =>       Exists fun q =>         Exists fun n =>           Exists fun s =>             And (ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q)               (And (ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ q)                 (And (instLENat.le 3 n)                   (And (instLENat.le 2 s)                     (And (instLENat.le (instHAdd.hAdd s 1) n)                       (And                         (Real.instLT.lt 0                           (ShapleyUnionGainReductionSharpConstant.gain n s q                             (ShapleyUnionGainReductionSharpConstant.threshold 1)))                         (Real.instLT.lt                           (ShapleyUnionGainReductionSharpConstant.gain n s q                             (ShapleyUnionGainReductionSharpConstant.threshold 2))                           0))))))",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": "And   (ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun B =>     instHPow.hPow (instMinNat.min B.card 30).cast (3 / 2))   (And     (ShapleyUnionGainReductionSharpConstant.MarginalSumBound (3 / 2) fun B =>       instHPow.hPow (instMinNat.min B.card 30).cast (3 / 2))     (And       (Real.instLE.le 0.349402         (ShapleyUnionGainReductionSharpConstant.gain 60 55           (fun B => instHPow.hPow (instMinNat.min B.card 30).cast (3 / 2))           (ShapleyUnionGainReductionSharpConstant.threshold 1)))       (Real.instLE.le         (ShapleyUnionGainReductionSharpConstant.gain 60 55           (fun B => instHPow.hPow (instMinNat.min B.card 30).cast (3 / 2))           (ShapleyUnionGainReductionSharpConstant.threshold 2))         (Real.instNeg.neg 0.205594))))",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": "And (ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun B => instHPow.hPow (instMinNat.min B.card 20).cast 2)   (And     (ShapleyUnionGainReductionSharpConstant.MarginalSumBound 2 fun B => instHPow.hPow (instMinNat.min B.card 20).cast 2)     (And       (Real.instLT.lt 0         (ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun B => instHPow.hPow (instMinNat.min B.card 20).cast 2)           (ShapleyUnionGainReductionSharpConstant.threshold 1)))       (And         (Real.instLT.lt           (abs             (instHSub.hSub               (ShapleyUnionGainReductionSharpConstant.gain 30 27                 (fun B => instHPow.hPow (instMinNat.min B.card 20).cast 2)                 (ShapleyUnionGainReductionSharpConstant.threshold 1))               0.153216))           (instHDiv.hDiv 1 (instHPow.hPow 10 6)))         (And           (Real.instLT.lt             (ShapleyUnionGainReductionSharpConstant.gain 30 27               (fun B => instHPow.hPow (instMinNat.min B.card 20).cast 2)               (ShapleyUnionGainReductionSharpConstant.threshold 2))             0)           (Real.instLT.lt             (abs               (instHSub.hSub                 (ShapleyUnionGainReductionSharpConstant.gain 30 27                   (fun B => instHPow.hPow (instMinNat.min B.card 20).cast 2)                   (ShapleyUnionGainReductionSharpConstant.threshold 2))                 (Real.instNeg.neg 2.441295)))             (instHDiv.hDiv 1 (instHPow.hPow 10 6)))))))",
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ∀ (n : Nat),       instLENat.le 2 n →         ∀ (f : Nat → Real),           ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →             Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.gain n n q f)",
+      "ShapleyUnionGainReductionSharpConstant.gain_anyFirm": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T],   instLENat.le 1 (Fintype.card T) →     ∀ (n s : Nat),       instLENat.le 2 s →         instLENat.le s n →           Eq             (ShapleyUnionGainReductionSharpConstant.gain n s ShapleyUnionGainReductionSharpConstant.anyFirm               (ShapleyUnionGainReductionSharpConstant.threshold 1))             (instHSub.hSub               (instHDiv.hDiv (Fintype.card T).cast                 (instHMul.hMul (instHAdd.hAdd (instHSub.hSub n s).cast 1)                   (instHAdd.hAdd (instHAdd.hAdd (instHSub.hSub n s).cast (Fintype.card T).cast) 1)))               (instHDiv.hDiv (instHMul.hMul s.cast (Fintype.card T).cast)                 (instHMul.hMul n.cast (instHAdd.hAdd n.cast (Fintype.card T).cast))))",
+      "ShapleyUnionGainReductionSharpConstant.gain_eq": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s : Nat),   instLENat.le 1 n →     ∀ (q : Finset T → Real) (f : Nat → Real),       Eq (ShapleyUnionGainReductionSharpConstant.gain n s q f)         (instHSub.hSub           ((Finset.range (instHAdd.hAdd (instHSub.hSub n s) 1)).sum fun j =>             instHMul.hMul (instHSub.hSub (f (instHAdd.hAdd j s)) (f j))               (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                 (instHSub.hSub n s) j))           (instHMul.hMul s.cast             ((Finset.range n).sum fun k =>               instHMul.hMul (instHSub.hSub (f (instHAdd.hAdd k 1)) (f k))                 (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                   (instHSub.hSub n 1) k))))",
+      "ShapleyUnionGainReductionSharpConstant.gain_eq_sum_step": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s : Nat),   instLENat.le 1 n →     instLENat.le s n →       ∀ (q : Finset T → Real) (f : Nat → Real),         Eq (ShapleyUnionGainReductionSharpConstant.gain n s q f)           ((Finset.range n).sum fun k =>             instHMul.hMul (instHSub.hSub (f (instHAdd.hAdd k 1)) (f k))               (ShapleyUnionGainReductionSharpConstant.stepGain (ShapleyUnionGainReductionSharpConstant.availability q) n                 s k))",
+      "ShapleyUnionGainReductionSharpConstant.gain_nonneg_of_threshold_one": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q →       ∀ (n s : Nat),         instLENat.le 2 s →           instLENat.le s n →             Real.instLE.le 0                 (ShapleyUnionGainReductionSharpConstant.gain n s q                   (ShapleyUnionGainReductionSharpConstant.threshold 1)) →               ∀ (f : Nat → Real),                 ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →                   Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.gain n s q f)",
+      "ShapleyUnionGainReductionSharpConstant.gain_one_card": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (φ : Nat → Real) (r u : Nat),   Eq     (ShapleyUnionGainReductionSharpConstant.gain (instHAdd.hAdd (instHAdd.hAdd r u) 2) (instHAdd.hAdd u 1)       (fun B => φ B.card) (ShapleyUnionGainReductionSharpConstant.threshold 1))     ((Finset.range (instHAdd.hAdd (Fintype.card T) 1)).sum fun j =>       instHMul.hMul (φ j) (ShapleyUnionGainReductionSharpConstant.coefOne (Fintype.card T) r u j).cast)",
+      "ShapleyUnionGainReductionSharpConstant.gain_threshold_eq_sum": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s m : Nat),   instLENat.le 1 n →     instLENat.le s n →       instLENat.le m n →         ∀ (q : Finset T → Real),           Eq (ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold m))             ((Finset.range m).sum fun k =>               ShapleyUnionGainReductionSharpConstant.stepGain (ShapleyUnionGainReductionSharpConstant.availability q) n                 s k)",
+      "ShapleyUnionGainReductionSharpConstant.gain_threshold_one": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s : Nat),   instLENat.le 1 s →     instLENat.le s n →       ∀ (q : Finset T → Real),         Eq (ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1))           (instHSub.hSub             (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)               (instHSub.hSub n s) 0)             (instHMul.hMul s.cast               (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                 (instHSub.hSub n 1) 0)))",
+      "ShapleyUnionGainReductionSharpConstant.gain_threshold_one_eq_integral": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s : Nat),   instLENat.le 1 s →     instLENat.le s n →       ∀ (q : Finset T → Real),         Eq (ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1))           (intervalIntegral             (fun t =>               instHMul.hMul (ShapleyUnionGainReductionSharpConstant.availability q t)                 (instHSub.hSub (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub n s))                   (instHMul.hMul s.cast (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub n 1)))))             0 1 Real.measureSpace.volume)",
+      "ShapleyUnionGainReductionSharpConstant.gain_threshold_self": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s : Nat),   instLENat.le 1 n →     instLENat.le s n →       ∀ (q : Finset T → Real),         Eq (ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold n)) 0",
+      "ShapleyUnionGainReductionSharpConstant.gain_threshold_two": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s : Nat),   instLENat.le 2 s →     instLENat.le (instHAdd.hAdd s 1) n →       ∀ (q : Finset T → Real),         Eq (ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 2))           (instHSub.hSub             (instHAdd.hAdd               (instHMul.hMul 2                 (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                   (instHSub.hSub n s) 0))               (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                 (instHSub.hSub n s) 1))             (instHMul.hMul s.cast               (instHAdd.hAdd                 (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                   (instHSub.hSub n 1) 0)                 (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                   (instHSub.hSub n 1) 1))))",
+      "ShapleyUnionGainReductionSharpConstant.gain_threshold_two_eq": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (r u : Nat),   instLENat.le 1 u →     ∀ (q : Finset T → Real),       Eq         (ShapleyUnionGainReductionSharpConstant.gain (instHAdd.hAdd (instHAdd.hAdd r u) 2) (instHAdd.hAdd u 1) q           (ShapleyUnionGainReductionSharpConstant.threshold 2))         (instHSub.hSub           (instHAdd.hAdd             (instHMul.hMul 2               (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                 (instHAdd.hAdd r 1) 0))             (instHMul.hMul (instHAdd.hAdd r.cast 1)               (instHSub.hSub                 (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q) r                   0)                 (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                   (instHAdd.hAdd r 1) 0))))           (instHMul.hMul (instHAdd.hAdd u.cast 1)             (instHAdd.hAdd               (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                 (instHAdd.hAdd (instHAdd.hAdd r u) 1) 0)               (instHMul.hMul (instHAdd.hAdd (instHAdd.hAdd r.cast u.cast) 1)                 (instHSub.hSub                   (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                     (instHAdd.hAdd r u) 0)                   (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)                     (instHAdd.hAdd (instHAdd.hAdd r u) 1) 0))))))",
+      "ShapleyUnionGainReductionSharpConstant.gain_threshold_two_eq_integral": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s : Nat),   instLENat.le 2 s →     instLENat.le (instHAdd.hAdd s 1) n →       ∀ (q : Finset T → Real),         Eq (ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 2))           (intervalIntegral             (fun t =>               instHMul.hMul (ShapleyUnionGainReductionSharpConstant.availability q t)                 (instHSub.hSub                   (instHSub.hSub                     (instHAdd.hAdd (instHMul.hMul 2 (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub n s)))                       (instHMul.hMul (instHMul.hMul (instHSub.hSub n s).cast t)                         (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub (instHSub.hSub n s) 1))))                     (instHMul.hMul s.cast (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub n 1))))                   (instHMul.hMul (instHMul.hMul (instHMul.hMul s.cast (instHSub.hSub n 1).cast) t)                     (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub n 2)))))             0 1 Real.measureSpace.volume)",
+      "ShapleyUnionGainReductionSharpConstant.gain_two_card": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (φ : Nat → Real) (r u : Nat),   instLENat.le 1 u →     Eq       (ShapleyUnionGainReductionSharpConstant.gain (instHAdd.hAdd (instHAdd.hAdd r u) 2) (instHAdd.hAdd u 1)         (fun B => φ B.card) (ShapleyUnionGainReductionSharpConstant.threshold 2))       ((Finset.range (instHAdd.hAdd (Fintype.card T) 1)).sum fun j =>         instHMul.hMul (φ j) (ShapleyUnionGainReductionSharpConstant.coefTwo (Fintype.card T) r u j).cast)",
+      "ShapleyUnionGainReductionSharpConstant.game_three_halves_one": "Real.instLE.le 0.349402   (ShapleyUnionGainReductionSharpConstant.gain 60 55 (fun B => instHPow.hPow (instMinNat.min B.card 30).cast (3 / 2))     (ShapleyUnionGainReductionSharpConstant.threshold 1))",
+      "ShapleyUnionGainReductionSharpConstant.game_three_halves_two": "Real.instLE.le   (ShapleyUnionGainReductionSharpConstant.gain 60 55 (fun B => instHPow.hPow (instMinNat.min B.card 30).cast (3 / 2))     (ShapleyUnionGainReductionSharpConstant.threshold 2))   (Real.instNeg.neg 0.205594)",
+      "ShapleyUnionGainReductionSharpConstant.game_two_one": "Real.instLT.lt   (abs     (instHSub.hSub       (ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun B => instHPow.hPow (instMinNat.min B.card 20).cast 2)         (ShapleyUnionGainReductionSharpConstant.threshold 1))       0.153216))   (instHDiv.hDiv 1 (instHPow.hPow 10 6))",
+      "ShapleyUnionGainReductionSharpConstant.game_two_two": "Real.instLT.lt   (abs     (instHSub.hSub       (ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun B => instHPow.hPow (instMinNat.min B.card 20).cast 2)         (ShapleyUnionGainReductionSharpConstant.threshold 2))       (Real.instNeg.neg 2.441295)))   (instHDiv.hDiv 1 (instHPow.hPow 10 6))",
+      "ShapleyUnionGainReductionSharpConstant.hasDerivAt_availability": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real) (t : Real),   HasDerivAt (ShapleyUnionGainReductionSharpConstant.availability q)     (ShapleyUnionGainReductionSharpConstant.availabilityDeriv q t) t",
+      "ShapleyUnionGainReductionSharpConstant.integral_deriv_mul": "∀ (p p' : Real → Real),   (∀ (t : Real), HasDerivAt p (p' t) t) →     Continuous p' →       ∀ {d k : Nat},         instLTNat.lt k d →           Eq             (intervalIntegral               (fun t =>                 instHMul.hMul (p' t)                   (instHMul.hMul (instHPow.hPow t (instHAdd.hAdd k 1))                     (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub d k))))               0 1 Real.measureSpace.volume)             (instHSub.hSub               (instHMul.hMul (instHSub.hSub d.cast k.cast)                 (intervalIntegral                   (fun t =>                     instHMul.hMul (p t)                       (instHMul.hMul (instHPow.hPow t (instHAdd.hAdd k 1))                         (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub d (instHAdd.hAdd k 1)))))                   0 1 Real.measureSpace.volume))               (instHMul.hMul (instHAdd.hAdd k.cast 1)                 (intervalIntegral                   (fun t =>                     instHMul.hMul (p t)                       (instHMul.hMul (instHPow.hPow t k) (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub d k))))                   0 1 Real.measureSpace.volume)))",
+      "ShapleyUnionGainReductionSharpConstant.integral_one_sub_pow_expand": "∀ (p : Real → Real),   Continuous p →     ∀ (u r : Nat),       Eq         (intervalIntegral (fun t => instHMul.hMul (p t) (instHPow.hPow (instHSub.hSub 1 t) r)) 0 1           Real.measureSpace.volume)         ((Finset.range (instHAdd.hAdd u 1)).sum fun l =>           instHMul.hMul (u.choose l).cast             (intervalIntegral               (fun t =>                 instHMul.hMul (p t)                   (instHMul.hMul (instHPow.hPow t l)                     (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub (instHAdd.hAdd u r) l))))               0 1 Real.measureSpace.volume))",
+      "ShapleyUnionGainReductionSharpConstant.integral_pow_mul_one_sub_pow": "∀ (a b : Nat),   Eq     (intervalIntegral (fun t => instHMul.hMul (instHPow.hPow t a) (instHPow.hPow (instHSub.hSub 1 t) b)) 0 1       Real.measureSpace.volume)     (instHDiv.hDiv (instHMul.hMul a.factorial b.factorial).cast (instHAdd.hAdd (instHAdd.hAdd a b) 1).factorial.cast)",
+      "ShapleyUnionGainReductionSharpConstant.isNonnegMonotone_constFromTwo": "∀ {T : Type u} (d : Nat),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone     (ShapleyUnionGainReductionSharpConstant.constFromTwo (instHAdd.hAdd (instHMul.hMul 2 d.cast) 2)       (instHAdd.hAdd d.cast 2) (instHAdd.hAdd (instHMul.hMul 2 d.cast) 2))",
+      "ShapleyUnionGainReductionSharpConstant.isNonnegMonotone_min_rpow": "∀ {T : Type u} (h : Nat) (κ : Real),   Real.instLE.le 0 κ →     ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun B => instHPow.hPow (instMinNat.min B.card h).cast κ",
+      "ShapleyUnionGainReductionSharpConstant.kernel_three_halves_one": "Rat.instLE.le   (instHAdd.hAdd 0.349402     ((Finset.range 401).sum fun j =>       instHMul.hMul (instHDiv.hDiv 1 (instHPow.hPow 10 10))         (abs (ShapleyUnionGainReductionSharpConstant.coefOne 400 4 54 j))))   ((Finset.range 401).sum fun j =>     instHMul.hMul       (instHDiv.hDiv (ShapleyUnionGainReductionSharpConstant.powTable (instMinNat.min j 30)).cast (instHPow.hPow 10 10))       (ShapleyUnionGainReductionSharpConstant.coefOne 400 4 54 j))",
+      "ShapleyUnionGainReductionSharpConstant.kernel_three_halves_two": "Rat.instLE.le   (instHAdd.hAdd     ((Finset.range 401).sum fun j =>       instHMul.hMul         (instHDiv.hDiv (ShapleyUnionGainReductionSharpConstant.powTable (instMinNat.min j 30)).cast           (instHPow.hPow 10 10))         (ShapleyUnionGainReductionSharpConstant.coefTwo 400 4 54 j))     ((Finset.range 401).sum fun j =>       instHMul.hMul (instHDiv.hDiv 1 (instHPow.hPow 10 10))         (abs (ShapleyUnionGainReductionSharpConstant.coefTwo 400 4 54 j))))   (Rat.instNeg.neg 0.205594)",
+      "ShapleyUnionGainReductionSharpConstant.kernel_two_one": "Rat.instLT.lt   (abs     (instHSub.hSub       ((Finset.range 236).sum fun j =>         instHMul.hMul (instHPow.hPow (instMinNat.min j 20).cast 2)           (ShapleyUnionGainReductionSharpConstant.coefOne 235 2 26 j))       0.153216))   (instHDiv.hDiv 1 (instHPow.hPow 10 6))",
+      "ShapleyUnionGainReductionSharpConstant.kernel_two_two": "Rat.instLT.lt   (abs     (instHSub.hSub       ((Finset.range 236).sum fun j =>         instHMul.hMul (instHPow.hPow (instMinNat.min j 20).cast 2)           (ShapleyUnionGainReductionSharpConstant.coefTwo 235 2 26 j))       (Rat.instNeg.neg 2.441295)))   (instHDiv.hDiv 1 (instHPow.hPow 10 6))",
+      "ShapleyUnionGainReductionSharpConstant.marginalSumBound_constFromTwo": "∀ {T : Type u} [inst : DecidableEq T] (d : Nat) (κ : Real),   Real.instLE.le 1 κ →     Real.instLE.le (instHAdd.hAdd d.cast 2) (instHMul.hMul κ (instHAdd.hAdd d.cast 1)) →       ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ         (ShapleyUnionGainReductionSharpConstant.constFromTwo (instHAdd.hAdd (instHMul.hMul 2 d.cast) 2)           (instHAdd.hAdd d.cast 2) (instHAdd.hAdd (instHMul.hMul 2 d.cast) 2))",
+      "ShapleyUnionGainReductionSharpConstant.marginalSumBound_min_rpow": "∀ {T : Type u} [inst : DecidableEq T] (h : Nat) (κ : Real),   Real.instLE.le 1 κ →     ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ fun B => instHPow.hPow (instMinNat.min B.card h).cast κ",
+      "ShapleyUnionGainReductionSharpConstant.marginalSumBound_of_submodular": "∀ {T : Type u} [inst : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ShapleyUnionGainReductionSharpConstant.IsSubmodular q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q",
+      "ShapleyUnionGainReductionSharpConstant.mem_before": "∀ {N : Type u} [inst : Fintype N] (σ : Equiv N (Fin (Fintype.card N))) (i j : N),   Iff (SetLike.instMembership.mem (ShapleyUnionGainReductionSharpConstant.before σ i) j)     (instLTFin.lt (EquivLike.toFunLike.coe σ j) (EquivLike.toFunLike.coe σ i))",
+      "ShapleyUnionGainReductionSharpConstant.min_sq_eq_rpow": "∀ {T : Type u} (h : Nat),   Eq (fun B => instHPow.hPow (instMinNat.min B.card h).cast 2) fun B => instHPow.hPow (instMinNat.min B.card h).cast 2",
+      "ShapleyUnionGainReductionSharpConstant.moment_le_mul_moment_zero": "∀ (p p' : Real → Real),   (∀ (t : Real), HasDerivAt p (p' t) t) →     Continuous p' →       (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le (instHMul.hMul t (p' t)) (p t)) →         ∀ {d k : Nat},           instLENat.le k d →             Real.instLE.le (ShapleyUnionGainReductionSharpConstant.moment p d k)               (instHMul.hMul (instHAdd.hAdd k.cast 1) (ShapleyUnionGainReductionSharpConstant.moment p d 0))",
+      "ShapleyUnionGainReductionSharpConstant.moment_le_succ": "∀ (p p' : Real → Real),   (∀ (t : Real), HasDerivAt p (p' t) t) →     Continuous p' →       (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le 0 (p' t)) →         ∀ {d k : Nat},           instLTNat.lt k d →             Real.instLE.le (ShapleyUnionGainReductionSharpConstant.moment p d k)               (ShapleyUnionGainReductionSharpConstant.moment p d (instHAdd.hAdd k 1))",
+      "ShapleyUnionGainReductionSharpConstant.moment_nonneg": "∀ (p : Real → Real),   (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le 0 (p t)) →     ∀ (m k : Nat), Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.moment p m k)",
+      "ShapleyUnionGainReductionSharpConstant.moment_one": "∀ (p : Real → Real),   Continuous p →     ∀ (m : Nat),       Eq (ShapleyUnionGainReductionSharpConstant.moment p (instHAdd.hAdd m 1) 1)         (instHMul.hMul (instHAdd.hAdd m.cast 1)           (instHSub.hSub (ShapleyUnionGainReductionSharpConstant.moment p m 0)             (ShapleyUnionGainReductionSharpConstant.moment p (instHAdd.hAdd m 1) 0)))",
+      "ShapleyUnionGainReductionSharpConstant.moment_succ_le": "∀ (p p' : Real → Real),   (∀ (t : Real), HasDerivAt p (p' t) t) →     Continuous p' →       (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le (instHMul.hMul t (p' t)) (p t)) →         ∀ {d k : Nat},           instLTNat.lt k d →             Real.instLE.le               (instHMul.hMul (instHAdd.hAdd k.cast 1)                 (ShapleyUnionGainReductionSharpConstant.moment p d (instHAdd.hAdd k 1)))               (instHMul.hMul (instHAdd.hAdd k.cast 2) (ShapleyUnionGainReductionSharpConstant.moment p d k))",
+      "ShapleyUnionGainReductionSharpConstant.moment_succ_sub_le": "∀ (p p' : Real → Real),   (∀ (t : Real), HasDerivAt p (p' t) t) →     Continuous p' →       (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le (instHMul.hMul t (p' t)) (p t)) →         ∀ {d k : Nat},           instLTNat.lt k d →             Real.instLE.le               (instHSub.hSub (ShapleyUnionGainReductionSharpConstant.moment p d (instHAdd.hAdd k 1))                 (ShapleyUnionGainReductionSharpConstant.moment p d k))               (ShapleyUnionGainReductionSharpConstant.moment p d 0)",
+      "ShapleyUnionGainReductionSharpConstant.moment_zero": "∀ (p : Real → Real) (m : Nat),   Eq (ShapleyUnionGainReductionSharpConstant.moment p m 0)     (intervalIntegral (fun t => instHMul.hMul (p t) (instHPow.hPow (instHSub.hSub 1 t) m)) 0 1 Real.measureSpace.volume)",
+      "ShapleyUnionGainReductionSharpConstant.moment_zero_card": "∀ {T : Type u} [inst : Fintype T] (φ : Nat → Real) (m : Nat),   Eq     (ShapleyUnionGainReductionSharpConstant.moment       (ShapleyUnionGainReductionSharpConstant.availability fun B => φ B.card) m 0)     ((Finset.range (instHAdd.hAdd (Fintype.card T) 1)).sum fun j =>       instHMul.hMul (φ j)         (instHDiv.hDiv           (instHMul.hMul ((Fintype.card T).choose j)               (instHMul.hMul j.factorial (instHAdd.hAdd (instHSub.hSub (Fintype.card T) j) m).factorial)).cast           (instHAdd.hAdd (instHAdd.hAdd (Fintype.card T) m) 1).factorial.cast))",
+      "ShapleyUnionGainReductionSharpConstant.moment_zero_card_rat": "∀ {T : Type u} [inst : Fintype T] (φ : Nat → Real) (m : Nat),   Eq     (ShapleyUnionGainReductionSharpConstant.moment       (ShapleyUnionGainReductionSharpConstant.availability fun B => φ B.card) m 0)     ((Finset.range (instHAdd.hAdd (Fintype.card T) 1)).sum fun j =>       instHMul.hMul (φ j) (ShapleyUnionGainReductionSharpConstant.cardWeight (Fintype.card T) m j).cast)",
+      "ShapleyUnionGainReductionSharpConstant.moment_zero_constFromTwo": "∀ {T : Type u} [inst : Fintype T],   instLENat.le 1 (Fintype.card T) →     ∀ (a b c : Real) (m : Nat),       Eq         (ShapleyUnionGainReductionSharpConstant.moment           (ShapleyUnionGainReductionSharpConstant.availability             (ShapleyUnionGainReductionSharpConstant.constFromTwo a b c))           m 0)         (instHSub.hSub           (instHSub.hSub (instHDiv.hDiv c (instHAdd.hAdd m.cast 1))             (instHDiv.hDiv a (instHAdd.hAdd (instHAdd.hAdd (Fintype.card T).cast m.cast) 1)))           (instHDiv.hDiv (instHMul.hMul b (Fintype.card T).cast)             (instHMul.hMul (instHAdd.hAdd (Fintype.card T).cast m.cast)               (instHAdd.hAdd (instHAdd.hAdd (Fintype.card T).cast m.cast) 1))))",
+      "ShapleyUnionGainReductionSharpConstant.moment_zero_le": "∀ (p p' : Real → Real),   (∀ (t : Real), HasDerivAt p (p' t) t) →     Continuous p' →       (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le (instHMul.hMul t (p' t)) (p t)) →         ∀ (u r : Nat),           Real.instLE.le (ShapleyUnionGainReductionSharpConstant.moment p r 0)             (instHMul.hMul (ShapleyUnionGainReductionSharpConstant.moment p (instHAdd.hAdd u r) 0)               (instHDiv.hDiv                 (instHMul.hMul (instHAdd.hAdd (instHAdd.hAdd u.cast r.cast) 1)                   (instHAdd.hAdd (instHAdd.hAdd u.cast r.cast) 2))                 (instHMul.hMul (instHAdd.hAdd r.cast 1) (instHAdd.hAdd r.cast 2))))",
+      "ShapleyUnionGainReductionSharpConstant.moment_zero_pos": "∀ {T : Type u} [inst : Fintype T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     (Exists fun B => Ne (q B) 0) →       ∀ (m : Nat),         Real.instLT.lt 0           (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q) m 0)",
+      "ShapleyUnionGainReductionSharpConstant.mul_availabilityDeriv_le": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q →     ∀ {t : Real},       Real.instLE.le 0 t →         Real.instLE.le t 1 →           Real.instLE.le (instHMul.hMul t (ShapleyUnionGainReductionSharpConstant.availabilityDeriv q t))             (ShapleyUnionGainReductionSharpConstant.availability q t)",
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": "And   (∀ (T : Type u) [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),     ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →       ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q →         ∀ (n s : Nat),           instLENat.le 2 s →             instLENat.le s n →               And                 (Iff                   (∀ (f : Nat → Real),                     ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →                       Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.gain n s q f))                   (Real.instLE.le 0                     (ShapleyUnionGainReductionSharpConstant.gain n s q                       (ShapleyUnionGainReductionSharpConstant.threshold 1))))                 (And                   (Iff                     (Real.instLE.le 0                       (ShapleyUnionGainReductionSharpConstant.gain n s q                         (ShapleyUnionGainReductionSharpConstant.threshold 1)))                     (ShapleyUnionGainReductionSharpConstant.IntegralTest n s q))                   ((Exists fun B => Ne (q B) 0) →                     instLTNat.lt s n →                       Real.instLE.le 0                           (ShapleyUnionGainReductionSharpConstant.gain n s q                             (ShapleyUnionGainReductionSharpConstant.threshold 1)) →                         instLENat.le (instHMul.hMul (instHSub.hSub n s) (instHAdd.hAdd (instHSub.hSub n s) 1)) s)))   (And     (∀ (T : Type u) [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),       ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →         ShapleyUnionGainReductionSharpConstant.IsSubmodular q →           ∀ (n s : Nat),             instLENat.le 2 s →               instLENat.le s n →                 And                   (Iff                     (∀ (f : Nat → Real),                       ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →                         Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.gain n s q f))                     (Real.instLE.le 0                       (ShapleyUnionGainReductionSharpConstant.gain n s q                         (ShapleyUnionGainReductionSharpConstant.threshold 1))))                   (Iff                     (Real.instLE.le 0                       (ShapleyUnionGainReductionSharpConstant.gain n s q                         (ShapleyUnionGainReductionSharpConstant.threshold 1)))                     (ShapleyUnionGainReductionSharpConstant.IntegralTest n s q)))     (∀ (κ : Real),       Real.instLT.lt 1 κ →         Exists fun N =>           Exists fun q =>             Exists fun n =>               Exists fun s =>                 And (ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q)                   (And (ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ q)                     (And (instLENat.le 3 n)                       (And (instLENat.le 2 s)                         (And (instLENat.le (instHAdd.hAdd s 1) n)                           (And                             (Real.instLT.lt 0                               (ShapleyUnionGainReductionSharpConstant.gain n s q                                 (ShapleyUnionGainReductionSharpConstant.threshold 1)))                             (Real.instLT.lt                               (ShapleyUnionGainReductionSharpConstant.gain n s q                                 (ShapleyUnionGainReductionSharpConstant.threshold 2))                               0))))))))",
+      "ShapleyUnionGainReductionSharpConstant.powTable_spec": "∀ (k : Nat),   SetLike.instMembership.mem (Finset.range 31) k →     And       (instLENat.le (instHPow.hPow (ShapleyUnionGainReductionSharpConstant.powTable k) 2)         (instHMul.hMul (instHPow.hPow k 3) (instHPow.hPow 10 20)))       (instLENat.le (instHMul.hMul (instHPow.hPow k 3) (instHPow.hPow 10 20))         (instHPow.hPow (instHAdd.hAdd (ShapleyUnionGainReductionSharpConstant.powTable k) 1) 2))",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T],   instLENat.le 1 (Fintype.card T) →     ∀ (n s : Nat),       instLENat.le 2 s →         instLENat.le s n →           Iff             (∀ (f : Nat → Real),               ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →                 Real.instLE.le 0                   (ShapleyUnionGainReductionSharpConstant.gain n s ShapleyUnionGainReductionSharpConstant.anyFirm f))             (instLENat.le               (instHMul.hMul (instHSub.hSub n s) (instHAdd.hAdd (instHAdd.hAdd (instHSub.hSub n s) (Fintype.card T)) 1))               n)",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q →       ∀ (n s : Nat),         instLENat.le 2 s →           instLTNat.lt s n →             (∀ (f : Nat → Real),                 ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →                   Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.gain n s q f)) →               ∀ (f : Nat → Real),                 ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →                   Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.gain n (instHAdd.hAdd s 1) q f)",
+      "ShapleyUnionGainReductionSharpConstant.shapley_eq_integral": "∀ {N : Type u} [inst : Fintype N] [inst_1 : DecidableEq N] (v : Finset N → Real) (i : N),   Eq (ShapleyUnionGainReductionSharpConstant.shapley v i)     (intervalIntegral       (fun t =>         (Finset.univ.erase i).powerset.sum fun S =>           instHMul.hMul             (instHMul.hMul (instHPow.hPow t S.card)               (instHPow.hPow (instHSub.hSub 1 t) (instHSub.hSub (instHSub.hSub (Fintype.card N) 1) S.card)))             (instHSub.hSub (v (Finset.instInsert.insert i S)) (v S)))       0 1 Real.measureSpace.volume)",
+      "ShapleyUnionGainReductionSharpConstant.shapley_eq_sum_subsets": "∀ {N : Type u} [inst : Fintype N] [inst_1 : DecidableEq N] (v : Finset N → Real) (i : N),   Eq (ShapleyUnionGainReductionSharpConstant.shapley v i)     ((Finset.univ.erase i).powerset.sum fun S =>       instHMul.hMul         (instHDiv.hDiv           (instHMul.hMul S.card.factorial (instHSub.hSub (instHSub.hSub (Fintype.card N) 1) S.card).factorial).cast           (Fintype.card N).factorial.cast)         (instHSub.hSub (v (Finset.instInsert.insert i S)) (v S)))",
+      "ShapleyUnionGainReductionSharpConstant.shapley_intCast": "∀ {N : Type u} [inst : Fintype N] [inst_1 : DecidableEq N] (v : Finset N → Int) (i : N) (a : Int),   Eq       (Finset.univ.sum fun σ =>         instHSub.hSub (v (Finset.instInsert.insert i (ShapleyUnionGainReductionSharpConstant.before σ i)))           (v (ShapleyUnionGainReductionSharpConstant.before σ i)))       a →     Eq (ShapleyUnionGainReductionSharpConstant.shapley (fun S => (v S).cast) i)       (instHDiv.hDiv a.cast (Fintype.card N).factorial.cast)",
+      "ShapleyUnionGainReductionSharpConstant.shapley_worker_eq": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n : Nat) (q : Finset T → Real) (f : Nat → Real)   (i : Fin (instHAdd.hAdd n 1)),   Eq     (ShapleyUnionGainReductionSharpConstant.shapley (ShapleyUnionGainReductionSharpConstant.worth (fun x => 1) q f)       (Sum.inl i))     ((Finset.range (instHAdd.hAdd n 1)).sum fun k =>       instHMul.hMul (instHSub.hSub (f (instHAdd.hAdd k 1)) (f k))         (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q) n k))",
+      "ShapleyUnionGainReductionSharpConstant.shapley_worth": "∀ {L : Type} {T : Type u} [inst : Fintype L] [inst_1 : DecidableEq L] [inst_2 : Fintype T] [inst_3 : DecidableEq T]   (w : L → Nat) (q : Finset T → Real) (f : Nat → Real) (x : L),   (∀ (y : L), Ne y x → Eq (w y) 1) →     ∀ (m : Nat),       Eq (Fintype.card L) (instHAdd.hAdd m 1) →         Eq           (ShapleyUnionGainReductionSharpConstant.shapley (ShapleyUnionGainReductionSharpConstant.worth w q f)             (Sum.inl x))           ((Finset.range (instHAdd.hAdd m 1)).sum fun k =>             instHMul.hMul (instHSub.hSub (f (instHAdd.hAdd k (w x))) (f k))               (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q) m                 k))",
+      "ShapleyUnionGainReductionSharpConstant.sharp_certificate_one": "∀ (y : Real),   Real.instLE.le 0 y →     ∀ (d M a n s : Real),       Eq d (instHAdd.hAdd y 2) →         Eq M (instHMul.hMul (instHMul.hMul 1600 (instHPow.hPow d 2)) (instHAdd.hAdd d 1)) →           Eq a (instHMul.hMul 20 d) →             Eq n                 (instHMul.hMul (instHMul.hMul 400 d)                   (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 40 (instHPow.hPow d 3)) (instHMul.hMul 9 d)) 3)) →               Eq s (instHAdd.hAdd (instHSub.hSub n a) 1) →                 Real.instLT.lt 0                   (instHSub.hSub                     (instHMul.hMul                       (instHSub.hSub                         (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                           (instHSub.hSub (instHAdd.hAdd M a) 1))                         (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) a))                       (instHMul.hMul (instHMul.hMul n (instHAdd.hAdd M n)) (instHSub.hSub (instHAdd.hAdd M n) 1)))                     (instHMul.hMul                       (instHMul.hMul s                         (instHSub.hSub                           (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                             (instHSub.hSub (instHAdd.hAdd M n) 1))                           (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) n)))                       (instHMul.hMul (instHMul.hMul a (instHAdd.hAdd M a)) (instHSub.hSub (instHAdd.hAdd M a) 1))))",
+      "ShapleyUnionGainReductionSharpConstant.sharp_certificate_two": "∀ (y : Real),   Real.instLE.le 0 y →     ∀ (d M a n s : Real),       Eq d (instHAdd.hAdd y 2) →         Eq M (instHMul.hMul (instHMul.hMul 1600 (instHPow.hPow d 2)) (instHAdd.hAdd d 1)) →           Eq a (instHMul.hMul 20 d) →             Eq n                 (instHMul.hMul (instHMul.hMul 400 d)                   (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 40 (instHPow.hPow d 3)) (instHMul.hMul 9 d)) 3)) →               Eq s (instHAdd.hAdd (instHSub.hSub n a) 1) →                 Real.instLT.lt                   (instHSub.hSub                     (instHMul.hMul                       (instHAdd.hAdd                         (instHMul.hMul                           (instHMul.hMul (instHSub.hSub 3 a)                             (instHSub.hSub                               (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                                 (instHSub.hSub (instHAdd.hAdd M a) 1))                               (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) a)))                           (instHMul.hMul (instHSub.hSub a 1) (instHSub.hSub (instHAdd.hAdd M a) 2)))                         (instHMul.hMul                           (instHMul.hMul (instHSub.hSub a 1)                             (instHSub.hSub                               (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                                 (instHSub.hSub (instHAdd.hAdd M a) 2))                               (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) (instHSub.hSub a 1))))                           (instHMul.hMul a (instHAdd.hAdd M a))))                       (instHMul.hMul                         (instHMul.hMul                           (instHMul.hMul (instHMul.hMul n (instHAdd.hAdd M n)) (instHSub.hSub (instHAdd.hAdd M n) 1))                           (instHSub.hSub n 1))                         (instHSub.hSub (instHAdd.hAdd M n) 2)))                     (instHMul.hMul                       (instHMul.hMul s                         (instHAdd.hAdd                           (instHMul.hMul                             (instHMul.hMul (instHSub.hSub 2 n)                               (instHSub.hSub                                 (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                                   (instHSub.hSub (instHAdd.hAdd M n) 1))                                 (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) n)))                             (instHMul.hMul (instHSub.hSub n 1) (instHSub.hSub (instHAdd.hAdd M n) 2)))                           (instHMul.hMul                             (instHMul.hMul (instHSub.hSub n 1)                               (instHSub.hSub                                 (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                                   (instHSub.hSub (instHAdd.hAdd M n) 2))                                 (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) (instHSub.hSub n 1))))                             (instHMul.hMul n (instHAdd.hAdd M n)))))                       (instHMul.hMul                         (instHMul.hMul                           (instHMul.hMul (instHMul.hMul a (instHAdd.hAdd M a)) (instHSub.hSub (instHAdd.hAdd M a) 1))                           (instHSub.hSub a 1))                         (instHSub.hSub (instHAdd.hAdd M a) 2))))                   0",
+      "ShapleyUnionGainReductionSharpConstant.sharp_gains": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (x r u : Nat),   Eq (Fintype.card T) (instHMul.hMul (instHMul.hMul 1600 (instHPow.hPow (instHAdd.hAdd x 2) 2)) (instHAdd.hAdd x 3)) →     Eq (instHAdd.hAdd r 2) (instHMul.hMul 20 (instHAdd.hAdd x 2)) →       Eq (instHAdd.hAdd (instHAdd.hAdd r u) 2)           (instHMul.hMul (instHMul.hMul 400 (instHAdd.hAdd x 2))             (instHAdd.hAdd               (instHAdd.hAdd (instHMul.hMul 40 (instHPow.hPow (instHAdd.hAdd x 2) 3))                 (instHMul.hMul 9 (instHAdd.hAdd x 2)))               3)) →         ∀ (q : Finset T → Real),           Eq q               (ShapleyUnionGainReductionSharpConstant.constFromTwo                 (instHAdd.hAdd (instHMul.hMul 2 (instHAdd.hAdd x 2).cast) 2) (instHAdd.hAdd (instHAdd.hAdd x 2).cast 2)                 (instHAdd.hAdd (instHMul.hMul 2 (instHAdd.hAdd x 2).cast) 2)) →             instLENat.le 1 u →               And                 (Real.instLT.lt 0                   (ShapleyUnionGainReductionSharpConstant.gain (instHAdd.hAdd (instHAdd.hAdd r u) 2) (instHAdd.hAdd u 1)                     q (ShapleyUnionGainReductionSharpConstant.threshold 1)))                 (Real.instLT.lt                   (ShapleyUnionGainReductionSharpConstant.gain (instHAdd.hAdd (instHAdd.hAdd r u) 2) (instHAdd.hAdd u 1)                     q (ShapleyUnionGainReductionSharpConstant.threshold 2))                   0)",
+      "ShapleyUnionGainReductionSharpConstant.sharp_identity_one": "∀ (d M a n s : Real),   Ne a 0 →     Ne (instHAdd.hAdd M a) 0 →       Ne (instHSub.hSub (instHAdd.hAdd M a) 1) 0 →         Ne n 0 →           Ne (instHAdd.hAdd M n) 0 →             Ne (instHSub.hSub (instHAdd.hAdd M n) 1) 0 →               Eq                 (instHMul.hMul                   (instHSub.hSub (ShapleyUnionGainReductionSharpConstant.sharpMoment d M a)                     (instHMul.hMul s (ShapleyUnionGainReductionSharpConstant.sharpMoment d M n)))                   (instHMul.hMul                     (instHMul.hMul                       (instHMul.hMul                         (instHMul.hMul (instHMul.hMul a (instHAdd.hAdd M a)) (instHSub.hSub (instHAdd.hAdd M a) 1)) n)                       (instHAdd.hAdd M n))                     (instHSub.hSub (instHAdd.hAdd M n) 1)))                 (instHSub.hSub                   (instHMul.hMul                     (instHSub.hSub                       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                         (instHSub.hSub (instHAdd.hAdd M a) 1))                       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) a))                     (instHMul.hMul (instHMul.hMul n (instHAdd.hAdd M n)) (instHSub.hSub (instHAdd.hAdd M n) 1)))                   (instHMul.hMul                     (instHMul.hMul s                       (instHSub.hSub                         (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                           (instHSub.hSub (instHAdd.hAdd M n) 1))                         (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) n)))                     (instHMul.hMul (instHMul.hMul a (instHAdd.hAdd M a)) (instHSub.hSub (instHAdd.hAdd M a) 1))))",
+      "ShapleyUnionGainReductionSharpConstant.sharp_identity_two": "∀ (d M a n s : Real),   Ne a 0 →     Ne (instHAdd.hAdd M a) 0 →       Ne (instHSub.hSub (instHAdd.hAdd M a) 1) 0 →         Ne n 0 →           Ne (instHAdd.hAdd M n) 0 →             Ne (instHSub.hSub (instHAdd.hAdd M n) 1) 0 →               Ne (instHSub.hSub a 1) 0 →                 Ne (instHSub.hSub (instHAdd.hAdd M a) 2) 0 →                   Ne (instHSub.hSub n 1) 0 →                     Ne (instHSub.hSub (instHAdd.hAdd M n) 2) 0 →                       Eq                         (instHMul.hMul                           (instHSub.hSub                             (instHAdd.hAdd (instHMul.hMul 2 (ShapleyUnionGainReductionSharpConstant.sharpMoment d M a))                               (instHMul.hMul (instHSub.hSub a 1)                                 (instHSub.hSub                                   (ShapleyUnionGainReductionSharpConstant.sharpMoment d M (instHSub.hSub a 1))                                   (ShapleyUnionGainReductionSharpConstant.sharpMoment d M a))))                             (instHMul.hMul s                               (instHAdd.hAdd (ShapleyUnionGainReductionSharpConstant.sharpMoment d M n)                                 (instHMul.hMul (instHSub.hSub n 1)                                   (instHSub.hSub                                     (ShapleyUnionGainReductionSharpConstant.sharpMoment d M (instHSub.hSub n 1))                                     (ShapleyUnionGainReductionSharpConstant.sharpMoment d M n))))))                           (instHMul.hMul                             (instHMul.hMul                               (instHMul.hMul                                 (instHMul.hMul (instHMul.hMul a (instHAdd.hAdd M a))                                   (instHSub.hSub (instHAdd.hAdd M a) 1))                                 (instHSub.hSub a 1))                               (instHSub.hSub (instHAdd.hAdd M a) 2))                             (instHMul.hMul                               (instHMul.hMul                                 (instHMul.hMul (instHMul.hMul n (instHAdd.hAdd M n))                                   (instHSub.hSub (instHAdd.hAdd M n) 1))                                 (instHSub.hSub n 1))                               (instHSub.hSub (instHAdd.hAdd M n) 2))))                         (instHSub.hSub                           (instHMul.hMul                             (instHAdd.hAdd                               (instHMul.hMul                                 (instHMul.hMul (instHSub.hSub 3 a)                                   (instHSub.hSub                                     (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                                       (instHSub.hSub (instHAdd.hAdd M a) 1))                                     (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) a)))                                 (instHMul.hMul (instHSub.hSub a 1) (instHSub.hSub (instHAdd.hAdd M a) 2)))                               (instHMul.hMul                                 (instHMul.hMul (instHSub.hSub a 1)                                   (instHSub.hSub                                     (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                                       (instHSub.hSub (instHAdd.hAdd M a) 2))                                     (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) (instHSub.hSub a 1))))                                 (instHMul.hMul a (instHAdd.hAdd M a))))                             (instHMul.hMul                               (instHMul.hMul                                 (instHMul.hMul (instHMul.hMul n (instHAdd.hAdd M n))                                   (instHSub.hSub (instHAdd.hAdd M n) 1))                                 (instHSub.hSub n 1))                               (instHSub.hSub (instHAdd.hAdd M n) 2)))                           (instHMul.hMul                             (instHMul.hMul s                               (instHAdd.hAdd                                 (instHMul.hMul                                   (instHMul.hMul (instHSub.hSub 2 n)                                     (instHSub.hSub                                       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                                         (instHSub.hSub (instHAdd.hAdd M n) 1))                                       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) n)))                                   (instHMul.hMul (instHSub.hSub n 1) (instHSub.hSub (instHAdd.hAdd M n) 2)))                                 (instHMul.hMul                                   (instHMul.hMul (instHSub.hSub n 1)                                     (instHSub.hSub                                       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 d) 2) M)                                         (instHSub.hSub (instHAdd.hAdd M n) 2))                                       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd d 2) M) (instHSub.hSub n 1))))                                   (instHMul.hMul n (instHAdd.hAdd M n)))))                             (instHMul.hMul                               (instHMul.hMul                                 (instHMul.hMul (instHMul.hMul a (instHAdd.hAdd M a))                                   (instHSub.hSub (instHAdd.hAdd M a) 1))                                 (instHSub.hSub a 1))                               (instHSub.hSub (instHAdd.hAdd M a) 2))))",
+      "ShapleyUnionGainReductionSharpConstant.size_bound_of_gain_nonneg": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q →       (Exists fun B => Ne (q B) 0) →         ∀ (n s : Nat),           instLENat.le 2 s →             instLENat.le s n →               Real.instLE.le 0                   (ShapleyUnionGainReductionSharpConstant.gain n s q                     (ShapleyUnionGainReductionSharpConstant.threshold 1)) →                 instLENat.le (instHMul.hMul (instHSub.hSub n s) (instHAdd.hAdd (instHSub.hSub n s) 1)) s",
+      "ShapleyUnionGainReductionSharpConstant.stepGain_le_succ": "∀ (p p' : Real → Real),   (∀ (t : Real), HasDerivAt p (p' t) t) →     Continuous p' →       (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le 0 (p' t)) →         (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le (instHMul.hMul t (p' t)) (p t)) →           ∀ (n s k : Nat),             instLENat.le s n →               instLENat.le (instHAdd.hAdd (instHSub.hSub n s) 1) s →                 instLTNat.lt k (instHSub.hSub n s) →                   Real.instLE.le 0                       (instHSub.hSub (ShapleyUnionGainReductionSharpConstant.moment p (instHSub.hSub n s) 0)                         (instHMul.hMul s.cast                           (ShapleyUnionGainReductionSharpConstant.moment p (instHSub.hSub n 1) 0))) →                     Real.instLE.le (ShapleyUnionGainReductionSharpConstant.stepGain p n s k)                       (ShapleyUnionGainReductionSharpConstant.stepGain p n s (instHAdd.hAdd k 1))",
+      "ShapleyUnionGainReductionSharpConstant.stepGain_succ_le": "∀ (p p' : Real → Real),   (∀ (t : Real), HasDerivAt p (p' t) t) →     Continuous p' →       (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le 0 (p t)) →         (∀ (t : Real), Real.instLE.le 0 t → Real.instLE.le t 1 → Real.instLE.le 0 (p' t)) →           ∀ (n s k : Nat),             instLENat.le (instHSub.hSub n s) k →               instLTNat.lt (instHAdd.hAdd k 1) n →                 Real.instLE.le (ShapleyUnionGainReductionSharpConstant.stepGain p n s (instHAdd.hAdd k 1))                   (ShapleyUnionGainReductionSharpConstant.stepGain p n s k)",
+      "ShapleyUnionGainReductionSharpConstant.sub_eq_sum_increments": "∀ (f : Nat → Real) (n s j : Nat),   instLENat.le (instHAdd.hAdd j s) n →     Eq (instHSub.hSub (f (instHAdd.hAdd j s)) (f j))       ((Finset.range n).sum fun k =>         ite (And (instLENat.le j k) (instLTNat.lt k (instHAdd.hAdd j s))) (instHSub.hSub (f (instHAdd.hAdd k 1)) (f k))           0)",
+      "ShapleyUnionGainReductionSharpConstant.succ_mul_moment_zero_succ_le": "∀ {T : Type u} [inst : Fintype T] [DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ∀ (r : Nat),       Real.instLE.le         (instHMul.hMul (instHAdd.hAdd r.cast 2)           (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)             (instHAdd.hAdd r 1) 0))         (instHMul.hMul (instHAdd.hAdd r.cast 1)           (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q) r 0))",
+      "ShapleyUnionGainReductionSharpConstant.sum_marginal_le_of_subset": "∀ {T : Type u} [inst : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsSubmodular q →     ∀ (B C : Finset T),       Finset.instPartialOrder.le C B →         Real.instLE.le (C.sum fun i => instHSub.hSub (q B) (q (B.erase i)))           (instHSub.hSub (q C) (q Finset.instEmptyCollection.emptyCollection))",
+      "ShapleyUnionGainReductionSharpConstant.sum_moment": "∀ (p : Real → Real),   Continuous p →     ∀ (m : Nat),       Eq ((Finset.range (instHAdd.hAdd m 1)).sum fun k => ShapleyUnionGainReductionSharpConstant.moment p m k)         (intervalIntegral (fun t => p t) 0 1 Real.measureSpace.volume)",
+      "ShapleyUnionGainReductionSharpConstant.sum_mul_nonneg_of_antitone": "∀ (d D : Nat → Real) (n : Nat),   (∀ (k : Nat), instLTNat.lt k n → Real.instLE.le 0 (d k)) →     (∀ (k : Nat), instLTNat.lt (instHAdd.hAdd k 1) n → Real.instLE.le (d (instHAdd.hAdd k 1)) (d k)) →       (∀ (m : Nat), instLENat.le m n → Real.instLE.le 0 ((Finset.range m).sum fun k => D k)) →         Real.instLE.le 0 ((Finset.range n).sum fun k => instHMul.hMul (d k) (D k))",
+      "ShapleyUnionGainReductionSharpConstant.sum_range_nonneg_of_unimodal": "∀ (D : Nat → Real) (n r : Nat),   Real.instLE.le 0 (D 0) →     (∀ (k : Nat), instLTNat.lt k r → Real.instLE.le (D k) (D (instHAdd.hAdd k 1))) →       (∀ (k : Nat),           instLENat.le r k → instLTNat.lt (instHAdd.hAdd k 1) n → Real.instLE.le (D (instHAdd.hAdd k 1)) (D k)) →         Eq ((Finset.range n).sum fun k => D k) 0 →           ∀ (m : Nat), instLENat.le m n → Real.instLE.le 0 ((Finset.range m).sum fun k => D k)",
+      "ShapleyUnionGainReductionSharpConstant.sum_sum_mem": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (Y : Finset T → T → Real),   Eq (Finset.univ.sum fun B => B.sum fun i => Y B i)     (Finset.univ.sum fun i => (Finset.univ.erase i).powerset.sum fun A => Y (Finset.instInsert.insert i A) i)",
+      "ShapleyUnionGainReductionSharpConstant.sum_sum_not_mem": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (Y : Finset T → T → Real),   Eq (Finset.univ.sum fun A => (Finset.instSDiff.sdiff Finset.univ A).sum fun i => Y A i)     (Finset.univ.sum fun i => (Finset.univ.erase i).powerset.sum fun A => Y A i)",
+      "ShapleyUnionGainReductionSharpConstant.threshold_isConcaveTech": "∀ (n m : Nat),   instLENat.le 1 m →     instLENat.le m n →       ShapleyUnionGainReductionSharpConstant.IsConcaveTech n (ShapleyUnionGainReductionSharpConstant.threshold m)",
+      "ShapleyUnionGainReductionSharpConstant.unionValue_eq": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n s : Nat) (q : Finset T → Real) (f : Nat → Real),   Eq (ShapleyUnionGainReductionSharpConstant.unionValue n s q f)     ((Finset.range (instHAdd.hAdd (instHSub.hSub n s) 1)).sum fun j =>       instHMul.hMul (instHSub.hSub (f (instHAdd.hAdd j s)) (f j))         (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)           (instHSub.hSub n s) j))",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q →       ∀ (n s : Nat),         instLENat.le 2 s →           instLENat.le s n →             And               (Iff                 (∀ (f : Nat → Real),                   ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →                     Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.gain n s q f))                 (Real.instLE.le 0                   (ShapleyUnionGainReductionSharpConstant.gain n s q                     (ShapleyUnionGainReductionSharpConstant.threshold 1))))               (Iff                 (Real.instLE.le 0                   (ShapleyUnionGainReductionSharpConstant.gain n s q                     (ShapleyUnionGainReductionSharpConstant.threshold 1)))                 (ShapleyUnionGainReductionSharpConstant.IntegralTest n s q))",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ShapleyUnionGainReductionSharpConstant.IsSubmodular q →       ∀ (n s : Nat),         instLENat.le 2 s →           instLENat.le s n →             And (ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q)               (And                 (Iff                   (∀ (f : Nat → Real),                     ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f →                       Real.instLE.le 0 (ShapleyUnionGainReductionSharpConstant.gain n s q f))                   (Real.instLE.le 0                     (ShapleyUnionGainReductionSharpConstant.gain n s q                       (ShapleyUnionGainReductionSharpConstant.threshold 1))))                 (Iff                   (Real.instLE.le 0                     (ShapleyUnionGainReductionSharpConstant.gain n s q                       (ShapleyUnionGainReductionSharpConstant.threshold 1)))                   (ShapleyUnionGainReductionSharpConstant.IntegralTest n s q)))",
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → Real),   ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q →     ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q →       (Exists fun B => Ne (q B) 0) →         ∀ (n s : Nat),           instLENat.le 2 s →             instLTNat.lt s n →               Real.instLE.le 0                   (ShapleyUnionGainReductionSharpConstant.gain n s q                     (ShapleyUnionGainReductionSharpConstant.threshold 1)) →                 instLENat.le (instHMul.hMul (instHSub.hSub n s) (instHAdd.hAdd (instHSub.hSub n s) 1)) s",
+      "ShapleyUnionGainReductionSharpConstant.workerValue_eq": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (n : Nat),   instLENat.le 1 n →     ∀ (q : Finset T → Real) (f : Nat → Real),       Eq (ShapleyUnionGainReductionSharpConstant.workerValue n q f)         ((Finset.range n).sum fun k =>           instHMul.hMul (instHSub.hSub (f (instHAdd.hAdd k 1)) (f k))             (ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.availability q)               (instHSub.hSub n 1) k))",
+      "ShapleyUnionGainReductionSharpConstant.worth_eq_intWorth": "∀ {L : Type} {T : Type u} (w : L → Nat),   Eq     (ShapleyUnionGainReductionSharpConstant.worth w ShapleyUnionGainReductionSharpConstant.anyFirm       (ShapleyUnionGainReductionSharpConstant.threshold 1))     fun S => (ShapleyUnionGainReductionSharpConstant.intWorth w S).cast"
+    },
+    "verify_axiom_queries_count": 140,
+    "trusted_definition_surface": [
+      "ShapleyUnionGainReductionSharpConstant.IntegralTest (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.IsConcaveTech (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.IsSubmodular (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.MarginalSumBound (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.availability (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.availabilityDeriv (ShapleyUnionGainReductionSharpConstant.Availability)",
+      "ShapleyUnionGainReductionSharpConstant.before (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.cardWeight (ShapleyUnionGainReductionSharpConstant.Examples)",
+      "ShapleyUnionGainReductionSharpConstant.coefOne (ShapleyUnionGainReductionSharpConstant.Examples)",
+      "ShapleyUnionGainReductionSharpConstant.coefTwo (ShapleyUnionGainReductionSharpConstant.Examples)",
+      "ShapleyUnionGainReductionSharpConstant.constFromTwo (ShapleyUnionGainReductionSharpConstant.Symmetric)",
+      "ShapleyUnionGainReductionSharpConstant.gain (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.intWorth (ShapleyUnionGainReductionSharpConstant.SmallGames)",
+      "ShapleyUnionGainReductionSharpConstant.moment (ShapleyUnionGainReductionSharpConstant.Moments)",
+      "ShapleyUnionGainReductionSharpConstant.powTable (ShapleyUnionGainReductionSharpConstant.Examples)",
+      "ShapleyUnionGainReductionSharpConstant.shapley (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.sharpMoment (ShapleyUnionGainReductionSharpConstant.Sharp)",
+      "ShapleyUnionGainReductionSharpConstant.sharpMoment._proof_1 (ShapleyUnionGainReductionSharpConstant.Sharp)",
+      "ShapleyUnionGainReductionSharpConstant.stepGain (ShapleyUnionGainReductionSharpConstant.Reduction)",
+      "ShapleyUnionGainReductionSharpConstant.threshold (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.unionValue (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.workerValue (ShapleyUnionGainReductionSharpConstant.Defs)",
+      "ShapleyUnionGainReductionSharpConstant.worth (ShapleyUnionGainReductionSharpConstant.Defs)"
+    ],
+    "custom_definition_count": 25,
+    "spec_comparator_checked": 25,
+    "spec_comparator_theorems_checked": 11,
+    "spec_comparator_definitions_checked": 14,
+    "spec_helpers_compared": [],
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": "(∀ (T : Type u) [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) ↔ 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)) ∧ (0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ↔ ShapleyUnionGainReductionSharpConstant.IntegralTest n s q) ∧ ((∃ (B : Finset T), q B ≠ 0) → s < n → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) → (n - s) * (n - s + 1) ≤ s)) ∧ (∀ (T : Type u) [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.IsSubmodular q → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) ↔ 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)) ∧ (0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ↔ ShapleyUnionGainReductionSharpConstant.IntegralTest n s q)) ∧ ∀ (κ : ℝ), 1 < κ → ∃ (N : ℕ) (q : Finset (Fin N) → ℝ) (n : ℕ) (s : ℕ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q ∧ ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ q ∧ 3 ≤ n ∧ 2 ≤ s ∧ s + 1 ≤ n ∧ 0 < ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 2) < 0",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) ↔ 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)) ∧ (0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ↔ ShapleyUnionGainReductionSharpConstant.IntegralTest n s q)",
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q → (∃ (B : Finset T), q B ≠ 0) → ∀ (n s : ℕ), 2 ≤ s → s < n → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) → (n - s) * (n - s + 1) ≤ s",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.IsSubmodular q → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q ∧ ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) ↔ 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)) ∧ (0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ↔ ShapleyUnionGainReductionSharpConstant.IntegralTest n s q)",
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": "∀ (κ : ℝ), 1 < κ → ∃ (N : ℕ) (q : Finset (Fin N) → ℝ) (n : ℕ) (s : ℕ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q ∧ ShapleyUnionGainReductionSharpConstant.MarginalSumBound κ q ∧ 3 ≤ n ∧ 2 ≤ s ∧ s + 1 ≤ n ∧ 0 < ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 2) < 0",
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ∀ (n : ℕ), 2 ≤ n → ∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n n q f",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T] (q : Finset T → ℝ), ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q → ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q → ∀ (n s : ℕ), 2 ≤ s → s < n → (∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) → ∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n (s + 1) q f",
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T], 1 ≤ Fintype.card T → ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone ShapleyUnionGainReductionSharpConstant.anyFirm ∧ ShapleyUnionGainReductionSharpConstant.IsSubmodular ShapleyUnionGainReductionSharpConstant.anyFirm ∧ (∀ (t : ℝ), ShapleyUnionGainReductionSharpConstant.availability ShapleyUnionGainReductionSharpConstant.anyFirm t = 1 - (1 - t) ^ Fintype.card T) ∧ (∀ (n s : ℕ), 2 ≤ s → s ≤ n → ShapleyUnionGainReductionSharpConstant.gain n s ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = ↑(Fintype.card T) / ((↑(n - s) + 1) * (↑(n - s) + ↑(Fintype.card T) + 1)) - ↑s * ↑(Fintype.card T) / (↑n * (↑n + ↑(Fintype.card T)))) ∧ ∀ (r : ℕ), 1 ≤ r → ShapleyUnionGainReductionSharpConstant.gain (r * (r + Fintype.card T + 1)) (r * (r + Fintype.card T)) ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = 0",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": "∀ {T : Type u} [inst : Fintype T] [inst_1 : DecidableEq T], 1 ≤ Fintype.card T → ∀ (n s : ℕ), 2 ≤ s → s ≤ n → ((∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s ShapleyUnionGainReductionSharpConstant.anyFirm f) ↔ (n - s) * (n - s + Fintype.card T + 1) ≤ n)",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": "(ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) ∧ (ShapleyUnionGainReductionSharpConstant.MarginalSumBound 2 fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) ∧ 0 < ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ |ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 1) - 0.153216| < 1 / 10 ^ 6 ∧ ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 2) < 0 ∧ |ShapleyUnionGainReductionSharpConstant.gain 30 27 (fun (B : Finset (Fin 235)) => ↑(min B.card 20) ^ 2) (ShapleyUnionGainReductionSharpConstant.threshold 2) - -2.441295| < 1 / 10 ^ 6",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": "(ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun (B : Finset (Fin 400)) => ↑(min B.card 30) ^ (3 / 2)) ∧ (ShapleyUnionGainReductionSharpConstant.MarginalSumBound (3 / 2) fun (B : Finset (Fin 400)) => ↑(min B.card 30) ^ (3 / 2)) ∧ 0.349402 ≤ ShapleyUnionGainReductionSharpConstant.gain 60 55 (fun (B : Finset (Fin 400)) => ↑(min B.card 30) ^ (3 / 2)) (ShapleyUnionGainReductionSharpConstant.threshold 1) ∧ ShapleyUnionGainReductionSharpConstant.gain 60 55 (fun (B : Finset (Fin 400)) => ↑(min B.card 30) ^ (3 / 2)) (ShapleyUnionGainReductionSharpConstant.threshold 2) ≤ -0.205594"
+    },
+    "statement_sha256": {
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": "6c22517dee8a39ff46c0579f62d75e74d5a21e4c3b92a538eca4efa21bc6fbc2",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": "34a1d801ec0c04f70ecef0016ebaccee08a4cca8d7d3418a280857b2215b881e",
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": "f39bcba5743dcc77731a78227a4189cc1944556f545d19e51c16dd63f0aa5042",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": "6a6d336d529c7fac3a51f4be21f28bfc53f5b466d11f2b9887df22a8ae27ba0d",
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": "2d2c422744a969eba7aa8983f9e1dca27365bdb54b9e306770d4b4553702849a",
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": "ff8ebef5d9d62d5f9f649ca71c6a41bd3ad13791bf43566d669e7dd2f305e9cb",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": "4c6ff210fa8a18bf1f4c1cbfce6ac0715e722af94c8ca1161d6d68ddf6a038cf",
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": "6074093a9c24db731085e86fd401d7d406eab97e2de7a28d8f4b21eb7d6e765a",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": "695f27a7ff23ba6f49181f2e64a27761744a54ec9ff5cee47c4466cf5bb2dc98",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": "c74154c8209c83828bfd49841eef92639d73aefe58889606a6ef829673b79627",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": "f0be9aa0a8771bc2c5dddf2fa78c90ff930a993ff857e3730c4142037bfeeba3"
+    },
+    "binders": {
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": 0,
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": 10,
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": 12,
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": 10,
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": 2,
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": 9,
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": 13,
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": 4,
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": 8,
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": 0,
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": 0
+    },
+    "witness_coverage": {
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": "inapplicable",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": "required",
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": "required",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": "required",
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": "required",
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": "required",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": "required",
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": "required",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": "required",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": "inapplicable",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": "inapplicable"
+    },
+    "nonvacuity": {
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": "True",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": "∃ (T : Type u) (inst : Fintype T) (inst : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True",
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": "∃ (T : Type u) (inst : Fintype T) (inst_1 : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (_ : ∃ (B : Finset T), q B ≠ 0) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s < n) (_ : 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)), True",
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": "∃ (T : Type u) (inst : Fintype T) (inst : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.IsSubmodular q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True",
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": "∃ (κ : ℝ) (_ : 1 < κ), True",
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": "∃ (T : Type u) (inst : Fintype T) (inst : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (n : ℕ) (_ : 2 ≤ n) (f : ℕ → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f), True",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": "∃ (T : Type u) (inst : Fintype T) (inst_1 : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s < n) (_ : ∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) (f : ℕ → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f), True",
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": "∃ (T : Type u) (inst : Fintype T) (inst_1 : DecidableEq T) (_ : 1 ≤ Fintype.card T), True",
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": "∃ (T : Type u) (inst : Fintype T) (inst_1 : DecidableEq T) (_ : 1 ≤ Fintype.card T) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": "True",
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": "True"
+    },
+    "witnesses": {
+      "ShapleyUnionGainReductionSharpConstant.competing_firms_gain": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.competing_firms_gain_nonvacuous"
+      ],
+      "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.constant_one_best_possible_nonvacuous"
+      ],
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves": [],
+      "ShapleyUnionGainReductionSharpConstant.explicit_game_two": [],
+      "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.full_union_gain_nonneg_nonvacuous"
+      ],
+      "ShapleyUnionGainReductionSharpConstant.one_function_union_test": [],
+      "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_competing_firms_iff_nonvacuous"
+      ],
+      "ShapleyUnionGainReductionSharpConstant.safe_union_succ": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_succ_nonvacuous"
+      ],
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_nonvacuous"
+      ],
+      "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_of_submodular_nonvacuous"
+      ],
+      "ShapleyUnionGainReductionSharpConstant.union_size_bound": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.union_size_bound_nonvacuous"
+      ]
+    },
+    "surface": [
+      "ShapleyUnionGainReductionSharpConstant.IsSubmodular",
+      "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "ShapleyUnionGainReductionSharpConstant.availability",
+      "ShapleyUnionGainReductionSharpConstant.threshold",
+      "ShapleyUnionGainReductionSharpConstant.gain",
+      "ShapleyUnionGainReductionSharpConstant.workerValue",
+      "ShapleyUnionGainReductionSharpConstant.worth",
+      "ShapleyUnionGainReductionSharpConstant.shapley",
+      "ShapleyUnionGainReductionSharpConstant.before",
+      "ShapleyUnionGainReductionSharpConstant.unionValue",
+      "ShapleyUnionGainReductionSharpConstant.IsConcaveTech",
+      "ShapleyUnionGainReductionSharpConstant.MarginalSumBound",
+      "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+      "ShapleyUnionGainReductionSharpConstant.anyFirm"
+    ],
+    "domain_model_surface": [
+      "ShapleyUnionGainReductionSharpConstant.IsSubmodular",
+      "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "ShapleyUnionGainReductionSharpConstant.availability",
+      "ShapleyUnionGainReductionSharpConstant.threshold",
+      "ShapleyUnionGainReductionSharpConstant.gain",
+      "ShapleyUnionGainReductionSharpConstant.workerValue",
+      "ShapleyUnionGainReductionSharpConstant.worth",
+      "ShapleyUnionGainReductionSharpConstant.shapley",
+      "ShapleyUnionGainReductionSharpConstant.before",
+      "ShapleyUnionGainReductionSharpConstant.unionValue",
+      "ShapleyUnionGainReductionSharpConstant.IsConcaveTech",
+      "ShapleyUnionGainReductionSharpConstant.MarginalSumBound",
+      "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+      "ShapleyUnionGainReductionSharpConstant.anyFirm"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+        "details": [
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.availability",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_two",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.one_function_union_test",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.shapley",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.unionValue",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ShapleyUnionGainReductionSharpConstant.union_size_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.worth",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.worth_all",
+        "statement": "ShapleyUnionGainReductionSharpConstant.worth (fun (x : Option (Fin 1)) => x.elim 2 fun (x : Fin 1) => 1) ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 3) Finset.univ = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.availability"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.availability_no_players",
+        "statement": "∀ (t : ℝ), ShapleyUnionGainReductionSharpConstant.availability (fun (x : Finset (Fin 0)) => 1) t = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_below",
+        "statement": "ShapleyUnionGainReductionSharpConstant.threshold 2 1 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsSubmodular",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.isSubmodular_anyFirm",
+        "statement": "ShapleyUnionGainReductionSharpConstant.IsSubmodular ShapleyUnionGainReductionSharpConstant.anyFirm"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+          "ShapleyUnionGainReductionSharpConstant.IsSubmodular"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_of_submodular_nonvacuous",
+        "statement": "∃ (T : Type u) (x : Fintype T) (x : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.IsSubmodular q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_above",
+        "statement": "ShapleyUnionGainReductionSharpConstant.threshold 2 5 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+          "ShapleyUnionGainReductionSharpConstant.IsConcaveTech"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.full_union_gain_nonneg_nonvacuous",
+        "statement": "∃ (T : Type u) (x : Fintype T) (x : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (n : ℕ) (_ : 2 ≤ n) (f : ℕ → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.shapley"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity",
+        "statement": "ShapleyUnionGainReductionSharpConstant.shapley (fun (S : Finset (Fin 2)) => ↑(if S.card = 2 then 1 else 0)) 0 = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+          "ShapleyUnionGainReductionSharpConstant.MarginalSumBound"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_nonvacuous",
+        "statement": "∃ (T : Type u) (x : Fintype T) (x : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.workerValue",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_ne",
+        "statement": "ShapleyUnionGainReductionSharpConstant.workerValue 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) ≠ 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsConcaveTech"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_square",
+        "statement": "¬ShapleyUnionGainReductionSharpConstant.IsConcaveTech 2 fun (k : ℕ) => ↑k ^ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.unionValue",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two",
+        "statement": "ShapleyUnionGainReductionSharpConstant.unionValue 2 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsSubmodular"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.not_isSubmodular",
+        "statement": "¬ShapleyUnionGainReductionSharpConstant.IsSubmodular fun (B : Finset (Fin 2)) => if B.card = 2 then 1 else 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.competing_firms_gain_nonvacuous",
+        "statement": "∃ (T : Type u) (x : Fintype T) (x_1 : DecidableEq T) (_ : 1 ≤ Fintype.card T), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsConcaveTech"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.isConcaveTech_linear",
+        "statement": "ShapleyUnionGainReductionSharpConstant.IsConcaveTech 4 fun (k : ℕ) => ↑k"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.gain",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three",
+        "statement": "ShapleyUnionGainReductionSharpConstant.gain 3 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsConcaveTech"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_decreasing",
+        "statement": "¬ShapleyUnionGainReductionSharpConstant.IsConcaveTech 1 fun (k : ℕ) => -↑k"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.availability",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm",
+        "statement": "∀ (t : ℝ), ShapleyUnionGainReductionSharpConstant.availability ShapleyUnionGainReductionSharpConstant.anyFirm t = t"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IntegralTest"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.not_integralTest_three",
+        "statement": "¬ShapleyUnionGainReductionSharpConstant.IntegralTest 3 2 fun (x : Finset (Fin 0)) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.constant_one_best_possible_nonvacuous",
+        "statement": "∃ (κ : ℝ) (_ : 1 < κ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.shapley"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity_ne",
+        "statement": "ShapleyUnionGainReductionSharpConstant.shapley (fun (S : Finset (Fin 2)) => ↑(if S.card = 2 then 1 else 0)) 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.MarginalSumBound"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.not_marginalSumBound_one",
+        "statement": "¬ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 fun (B : Finset (Fin 2)) => if B.card = 2 then 1 else 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_isConcaveTech_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 1 ≤ m) (_ : m ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+          "ShapleyUnionGainReductionSharpConstant.MarginalSumBound",
+          "ShapleyUnionGainReductionSharpConstant.gain",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.union_size_bound_nonvacuous",
+        "statement": "∃ (T : Type u) (x : Fintype T) (x_1 : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (_ : ∃ (B : Finset T), q B ≠ 0) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s < n) (_ : 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q (ShapleyUnionGainReductionSharpConstant.threshold 1)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.unionValue",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two_ne",
+        "statement": "ShapleyUnionGainReductionSharpConstant.unionValue 2 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) ≠ 1 / 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.anyFirm"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_empty",
+        "statement": "ShapleyUnionGainReductionSharpConstant.anyFirm ∅ ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.integralTest_two",
+        "statement": "ShapleyUnionGainReductionSharpConstant.IntegralTest 2 2 ShapleyUnionGainReductionSharpConstant.anyFirm"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+          "ShapleyUnionGainReductionSharpConstant.MarginalSumBound",
+          "ShapleyUnionGainReductionSharpConstant.IsConcaveTech",
+          "ShapleyUnionGainReductionSharpConstant.gain"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_succ_nonvacuous",
+        "statement": "∃ (T : Type u) (x : Fintype T) (x_1 : DecidableEq T) (q : Finset T → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone q) (_ : ShapleyUnionGainReductionSharpConstant.MarginalSumBound 1 q) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s < n) (_ : ∀ (f : ℕ → ℝ), ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f → 0 ≤ ShapleyUnionGainReductionSharpConstant.gain n s q f) (f : ℕ → ℝ) (_ : ShapleyUnionGainReductionSharpConstant.IsConcaveTech n f), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.worth",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.worth_no_firm",
+        "statement": "ShapleyUnionGainReductionSharpConstant.worth (fun (x : Fin 2) => 1) ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 2) {Sum.inl 0, Sum.inl 1} ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.gain",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms_neg",
+        "statement": "¬0 ≤ ShapleyUnionGainReductionSharpConstant.gain 3 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.before"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.before_one",
+        "statement": "ShapleyUnionGainReductionSharpConstant.before (finCongr ⋯) 1 = {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.MarginalSumBound"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.marginalSumBound_two",
+        "statement": "ShapleyUnionGainReductionSharpConstant.MarginalSumBound 2 fun (B : Finset (Fin 2)) => if B.card = 2 then 1 else 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.before"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.not_mem_before",
+        "statement": "1 ∉ ShapleyUnionGainReductionSharpConstant.before (finCongr ⋯) 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.availability",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm_ne",
+        "statement": "ShapleyUnionGainReductionSharpConstant.availability ShapleyUnionGainReductionSharpConstant.anyFirm (1 / 2) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.workerValue",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two",
+        "statement": "ShapleyUnionGainReductionSharpConstant.workerValue 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = 1 / 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.isNonnegMonotone_anyFirm",
+        "statement": "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone ShapleyUnionGainReductionSharpConstant.anyFirm"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.gain",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.gain_two",
+        "statement": "ShapleyUnionGainReductionSharpConstant.gain 2 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = 1 / 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_competing_firms_iff_nonvacuous",
+        "statement": "∃ (T : Type u) (x : Fintype T) (x_1 : DecidableEq T) (_ : 1 ≤ Fintype.card T) (n : ℕ) (s : ℕ) (_ : 2 ≤ s) (_ : s ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.shapley",
+          "ShapleyUnionGainReductionSharpConstant.worth",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold",
+          "ShapleyUnionGainReductionSharpConstant.workerValue"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_other",
+        "statement": "ShapleyUnionGainReductionSharpConstant.shapley (ShapleyUnionGainReductionSharpConstant.worth (fun (x : Fin 2) => 1) ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1)) (Sum.inl 1) = ShapleyUnionGainReductionSharpConstant.workerValue 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.gain",
+          "ShapleyUnionGainReductionSharpConstant.anyFirm",
+          "ShapleyUnionGainReductionSharpConstant.threshold"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms",
+        "statement": "ShapleyUnionGainReductionSharpConstant.gain 3 2 ShapleyUnionGainReductionSharpConstant.anyFirm (ShapleyUnionGainReductionSharpConstant.threshold 1) = -(1 / 60)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.not_isNonnegMonotone",
+        "statement": "¬ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone fun (B : Finset (Fin 1)) => if B.card = 0 then 1 else 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ShapleyUnionGainReductionSharpConstant.anyFirm"
+        ],
+        "name": "ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_univ",
+        "statement": "ShapleyUnionGainReductionSharpConstant.anyFirm Finset.univ = 1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_univ",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.availability_no_players",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.before_one",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.gain_two",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.integralTest_two",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.isConcaveTech_linear",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.isNonnegMonotone_anyFirm",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.isSubmodular_anyFirm",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.marginalSumBound_two",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_above",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_other",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.worth_all"
+      ],
+      "negative": [
+        "ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_empty",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm_ne",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms_neg",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.not_integralTest_three",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_decreasing",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_square",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.not_isNonnegMonotone",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.not_isSubmodular",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.not_marginalSumBound_one",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.not_mem_before",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity_ne",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_below",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two_ne",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_ne",
+        "ShapleyUnionGainReductionSharpConstant.Sanity.worth_no_firm"
+      ]
+    }
+  },
+  "target": "ShapleyUnionGainReductionSharpConstant",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "ShapleyUnionGainReductionSharpConstant/Sanity.lean",
+  "source_files": 14,
+  "sources_sha256": "a65df2226b3996d2142977097eeb7fe4cc5d835c79bd831577368f6fe4b048f3",
+  "per_file_sha256": {
+    "ShapleyUnionGainReductionSharpConstant.lean": "aa8adaba73faf847fae20d9e4e3c6efedb0dc42eb0423442cc202873753da174",
+    "ShapleyUnionGainReductionSharpConstant/Availability.lean": "9030b4ba5037227af851ba8173b071aa126cc9db96bddb42379e9d18ba3acfdd",
+    "ShapleyUnionGainReductionSharpConstant/Defs.lean": "0ca5dac8e89eb2808d702b9aa738ad560f9212e4a46670e6ac56506a374c39a7",
+    "ShapleyUnionGainReductionSharpConstant/Examples.lean": "d3d485d5f3180f24a8d91c5b3b77b7433aba1ebebc41403b528e38f42783f9ec",
+    "ShapleyUnionGainReductionSharpConstant/Main.lean": "028d4a83748a5f6cc3e66e0a8e427650a6d26284776b62842de9fa5894e1db58",
+    "ShapleyUnionGainReductionSharpConstant/Moments.lean": "c6dd12ceb2818ed34029936a1aecc9ed70bd9c2859195d81ace4e4ce5fb5af48",
+    "ShapleyUnionGainReductionSharpConstant/Orders.lean": "3bce037e9c8fc14d955337d2f8ab6f990748b0e9493322b221ffca4c42cb6363",
+    "ShapleyUnionGainReductionSharpConstant/Reduction.lean": "d5760cfa61b0c91d0606c85f906227dcdb9d70e9373465ffd6f1d4e7e49b1ef0",
+    "ShapleyUnionGainReductionSharpConstant/Sanity.lean": "2e60f31c5531391002e3c55fc24f4175d1f224bca4aac280f1aacf882f9f2577",
+    "ShapleyUnionGainReductionSharpConstant/Sharp.lean": "8d2c30cf21e8f7bfd6b70aec67bc0433916e20aec6008aa441c2fc23aa0b4e6c",
+    "ShapleyUnionGainReductionSharpConstant/SizeBound.lean": "15b33de8d5c63ff9f1ccd01e29399bda23a0bd781b0a9396bfa99641d4b38928",
+    "ShapleyUnionGainReductionSharpConstant/SmallGames.lean": "02ab14983354b1fa2b5b028fbe878213a484763b178e02476573562aeca6e82d",
+    "ShapleyUnionGainReductionSharpConstant/Symmetric.lean": "a55f594014042678c8c4d92fdb295c068092528fe0d6f57f6af898c155cea5d5",
+    "ShapleyUnionGainReductionSharpConstant/Verify.lean": "60df5cf327c275e7c0e0c2e713cdb346e25ef0101cdac333046f43601453cdbd"
+  },
+  "inputs_sha256": {
+    "ShapleyUnionGainReductionSharpConstant/Verify.lean": "60df5cf327c275e7c0e0c2e713cdb346e25ef0101cdac333046f43601453cdbd",
+    "ShapleyUnionGainReductionSharpConstant.lean": "aa8adaba73faf847fae20d9e4e3c6efedb0dc42eb0423442cc202873753da174",
+    "ShapleyUnionGainReductionSharpConstant/Availability.lean": "9030b4ba5037227af851ba8173b071aa126cc9db96bddb42379e9d18ba3acfdd",
+    "ShapleyUnionGainReductionSharpConstant/Defs.lean": "0ca5dac8e89eb2808d702b9aa738ad560f9212e4a46670e6ac56506a374c39a7",
+    "ShapleyUnionGainReductionSharpConstant/Examples.lean": "d3d485d5f3180f24a8d91c5b3b77b7433aba1ebebc41403b528e38f42783f9ec",
+    "ShapleyUnionGainReductionSharpConstant/Main.lean": "028d4a83748a5f6cc3e66e0a8e427650a6d26284776b62842de9fa5894e1db58",
+    "ShapleyUnionGainReductionSharpConstant/Moments.lean": "c6dd12ceb2818ed34029936a1aecc9ed70bd9c2859195d81ace4e4ce5fb5af48",
+    "ShapleyUnionGainReductionSharpConstant/Orders.lean": "3bce037e9c8fc14d955337d2f8ab6f990748b0e9493322b221ffca4c42cb6363",
+    "ShapleyUnionGainReductionSharpConstant/Reduction.lean": "d5760cfa61b0c91d0606c85f906227dcdb9d70e9373465ffd6f1d4e7e49b1ef0",
+    "ShapleyUnionGainReductionSharpConstant/Sanity.lean": "2e60f31c5531391002e3c55fc24f4175d1f224bca4aac280f1aacf882f9f2577",
+    "ShapleyUnionGainReductionSharpConstant/Sharp.lean": "8d2c30cf21e8f7bfd6b70aec67bc0433916e20aec6008aa441c2fc23aa0b4e6c",
+    "ShapleyUnionGainReductionSharpConstant/SizeBound.lean": "15b33de8d5c63ff9f1ccd01e29399bda23a0bd781b0a9396bfa99641d4b38928",
+    "ShapleyUnionGainReductionSharpConstant/SmallGames.lean": "02ab14983354b1fa2b5b028fbe878213a484763b178e02476573562aeca6e82d",
+    "ShapleyUnionGainReductionSharpConstant/Symmetric.lean": "a55f594014042678c8c4d92fdb295c068092528fe0d6f57f6af898c155cea5d5",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "d13eba6ce7583e73571455e894fc41ee2e3ea1d80e97928b408e903509f65c20"
+  },
+  "per_file_code_signatures": {
+    "ShapleyUnionGainReductionSharpConstant.lean": {
+      "code_sha256": "d3e5723489192f48803dcf1c0ab1c3b2cdbca58717a27067f5cdc64351f3c50b",
+      "code_lines": 3,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Availability.lean": {
+      "code_sha256": "352c8f1692bfa35604cdcd11c2bfba95a9d547a32751ed6d9e913095e2f47daa",
+      "code_lines": 207,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Defs.lean": {
+      "code_sha256": "48bd6393d117453c3a7c94ab4cdf17300fcccfc4938c4e4ce2fdf2d0c499ec30",
+      "code_lines": 44,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Examples.lean": {
+      "code_sha256": "bd8ce8e3ca1f423c7d42715cb76d04334a8652971d1268b2123ed1ff3b5493fa",
+      "code_lines": 191,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Main.lean": {
+      "code_sha256": "e275a2e4b5b4cb4a71f78dec5346a896daac345349907825010ce481aafc6eac",
+      "code_lines": 202,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Moments.lean": {
+      "code_sha256": "840b881906970f101d44049cd549b563859ccb9e029e8764f13e04f63e07df1d",
+      "code_lines": 220,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Orders.lean": {
+      "code_sha256": "ca173895e45067a2c6554247b6c0892f54cde1638309624a236b8198cf2f98d7",
+      "code_lines": 106,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Reduction.lean": {
+      "code_sha256": "dc1a9111061d58cd6bdaaafa10d28739149e86bcd596774348f3fac703d538e4",
+      "code_lines": 227,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          188,
+          false,
+          "mod_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Sanity.lean": {
+      "code_sha256": "8a18bfb5759b138a35532e3cf4ea9138883b88954eb1b06aabf85a06746c19b8",
+      "code_lines": 204,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "mod_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "mod_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "mod_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "mod_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Sharp.lean": {
+      "code_sha256": "7050d4e0038b8eb7925fe536457a492c32dbd646f5d45503bafbdc7d21a172f7",
+      "code_lines": 260,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/SizeBound.lean": {
+      "code_sha256": "b78e961a62955d054da57cb9ec4bdcdc3ccf4837b2dd13fb17fbc8fb22ef29b8",
+      "code_lines": 162,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/SmallGames.lean": {
+      "code_sha256": "c8f5c30b50a2f73370368f12beb48620bfc818a5a712735ef8a5ecc17c3db9be",
+      "code_lines": 54,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Symmetric.lean": {
+      "code_sha256": "0a97f3671838923e698ae7f4244674e203876c067cf22bea5b92929439fb010f",
+      "code_lines": 216,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "mod_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ShapleyUnionGainReductionSharpConstant/Verify.lean": {
+      "code_sha256": "ddb3372bff52c7b9488d4f22eb8c580d68bed29007864d8ffca9da8de52de80d",
+      "code_lines": 142,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "d13eba6ce7583e73571455e894fc41ee2e3ea1d80e97928b408e903509f65c20",
+    "lakefile.toml": "f4ad44e7a63ef04c19eee2ac1509d93b6f2370c6902635635a119dbca8c1bb1f"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "ShapleyUnionGainReductionSharpConstant.Sanity.worth_all",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.availability_no_players",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_below",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.isSubmodular_anyFirm",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_of_submodular_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_above",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.full_union_gain_nonneg_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_ne",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_square",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_isSubmodular",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.competing_firms_gain_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.isConcaveTech_linear",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_decreasing",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_integralTest_three",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.constant_one_best_possible_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity_ne",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_marginalSumBound_one",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.threshold_isConcaveTech_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.union_size_bound_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two_ne",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_empty",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.integralTest_two",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_succ_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.worth_no_firm",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms_neg",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.before_one",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.marginalSumBound_two",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_mem_before",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm_ne",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.isNonnegMonotone_anyFirm",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.gain_two",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_competing_firms_iff_nonvacuous",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_other",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.not_isNonnegMonotone",
+      "ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_univ"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 18,
+    "negative_tests": 15,
+    "errors": []
+  }
+}

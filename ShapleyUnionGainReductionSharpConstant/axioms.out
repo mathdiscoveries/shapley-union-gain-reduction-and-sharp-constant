@@ -1,0 +1,302 @@
+'ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.anyFirm_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.availability_no_players' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.availability_one_firm_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.before_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.competing_firms_gain_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.constant_one_best_possible_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.full_union_gain_nonneg_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.gain_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.gain_three_two_firms_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.gain_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.integralTest_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.isConcaveTech_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.isNonnegMonotone_anyFirm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.isSubmodular_anyFirm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.marginalSumBound_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.not_integralTest_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_decreasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.not_isConcaveTech_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.not_isNonnegMonotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.not_isSubmodular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.not_marginalSumBound_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.not_mem_before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_competing_firms_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_succ_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.shapley_unanimity_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.threshold_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.threshold_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.threshold_isConcaveTech_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.unionValue_two_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_of_submodular_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.union_size_bound_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.workerValue_two_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.worth_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.Sanity.worth_no_firm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.abs_rpow_sub_powTable_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.abs_sum_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.anyFirm_eq_constFromTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.anyFirm_isNonnegMonotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.anyFirm_isSubmodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.anyFirm_marginalSumBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.availabilityDeriv_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.availability_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.availability_constFromTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.availability_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.card_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.card_orders_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.card_orders_before_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.competing_firms_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.constant_one_best_possible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.continuous_availability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.continuous_availabilityDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.exists_gain_sign_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.explicit_game_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_anyFirm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_eq_sum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_nonneg_of_threshold_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_one_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_threshold_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_threshold_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_threshold_one_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_threshold_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_threshold_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_threshold_two_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_threshold_two_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.gain_two_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.game_three_halves_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.game_three_halves_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.game_two_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.game_two_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.hasDerivAt_availability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.integral_deriv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.integral_one_sub_pow_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.integral_pow_mul_one_sub_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.isNonnegMonotone_constFromTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.isNonnegMonotone_min_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.kernel_three_halves_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.kernel_three_halves_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.kernel_two_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.kernel_two_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.marginalSumBound_constFromTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.marginalSumBound_min_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.marginalSumBound_of_submodular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.mem_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.min_sq_eq_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_le_mul_moment_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_le_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_succ_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_zero_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_zero_card_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_zero_constFromTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_zero_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.moment_zero_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.mul_availabilityDeriv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.one_function_union_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.powTable_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.safe_union_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.shapley_eq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.shapley_eq_sum_subsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.shapley_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.shapley_worker_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.shapley_worth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sharp_certificate_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sharp_certificate_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sharp_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sharp_identity_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sharp_identity_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.size_bound_of_gain_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.stepGain_le_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.stepGain_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sub_eq_sum_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.succ_mul_moment_zero_succ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sum_marginal_le_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sum_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sum_mul_nonneg_of_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sum_range_nonneg_of_unimodal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sum_sum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.sum_sum_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.threshold_isConcaveTech' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.unionValue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.union_gain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.union_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.workerValue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShapleyUnionGainReductionSharpConstant.worth_eq_intWorth' depends on axioms: [propext, Classical.choice, Quot.sound]

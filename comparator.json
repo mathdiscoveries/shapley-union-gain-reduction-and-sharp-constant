@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ShapleyUnionGainReductionSharpConstant.one_function_union_test",
+    "ShapleyUnionGainReductionSharpConstant.union_gain_iff",
+    "ShapleyUnionGainReductionSharpConstant.union_size_bound",
+    "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular",
+    "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible",
+    "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg",
+    "ShapleyUnionGainReductionSharpConstant.safe_union_succ",
+    "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+    "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff",
+    "ShapleyUnionGainReductionSharpConstant.explicit_game_two",
+    "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

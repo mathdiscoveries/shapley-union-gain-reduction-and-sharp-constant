@@ -1,0 +1,339 @@
+{
+  "schema_version": 2,
+  "discipline": "econ-finance",
+  "sources_sha256": "a65df2226b3996d2142977097eeb7fe4cc5d835c79bd831577368f6fe4b048f3",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 140,
+    "specification_definitions": 14,
+    "compared_theorems": 11,
+    "supporting": 129,
+    "note": "ShapleyUnionGainReductionSharpConstant/Verify.lean queries #print axioms on all 140 theorems in the library: 11 compared theorems in Challenge.lean/Main.lean, 87 supporting proof theorems across the library modules, and 42 witness and behavioral theorems in Sanity.lean (all strictly within propext, Classical.choice, and Quot.sound). The 24 definitions (14 specification definitions in Challenge.lean/Defs.lean and 10 internal proof definitions, plus the compiler-generated auxiliary sharpMoment._proof_1) do not have standalone #print axioms queries, though every axiom entering a theorem proof through them is transitively checked."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "(i) Suppose q satisfies the marginal-sum bound with constant 1. Then for every n >= 2 and every s in {2,...,n} the following are equivalent: (a) Delta(f) >= 0 for every f in C_n; (b) Delta(f_1) >= 0; (c) the integral over [0,1] of p_q(t) [ (1-t)^(n-s) - s (1-t)^(n-1) ] dt is >= 0. If moreover q is not identically zero and s < n, these conditions imply s >= (n-s)(n-s+1). In particular (a), (b) and (c) are equivalent for every monotone submodular q: 2^T -> [0,infinity). (ii) The constant 1 is best possible: for every real kappa > 1 there are a finite set T, a monotone q: 2^T -> [0,infinity) satisfying the marginal-sum bound with constant kappa, and integers n >= 3 and 2 <= s <= n-1, such that Delta(f_1) > 0 > Delta(f_2).",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.one_function_union_test",
+      "lean_statement_sha256": "6c22517dee8a39ff46c0579f62d75e74d5a21e4c3b92a538eca4efa21bc6fbc2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable"
+    },
+    {
+      "id": "C2",
+      "is_main": false,
+      "informal_statement": "Suppose q satisfies the marginal-sum bound with constant 1. Then for every n >= 2 and every s in {2,...,n} the following are equivalent: (a) Delta(f) >= 0 for every f in C_n; (b) Delta(f_1) >= 0; (c) the integral over [0,1] of p_q(t) [ (1-t)^(n-s) - s (1-t)^(n-1) ] dt is >= 0.",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.union_gain_iff",
+      "lean_statement_sha256": "34a1d801ec0c04f70ecef0016ebaccee08a4cca8d7d3418a280857b2215b881e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "is_main": false,
+      "informal_statement": "If moreover q is not identically zero and s < n, these conditions imply s >= (n-s)(n-s+1).",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.union_size_bound",
+      "lean_statement_sha256": "f39bcba5743dcc77731a78227a4189cc1944556f545d19e51c16dd63f0aa5042",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ShapleyUnionGainReductionSharpConstant.Sanity.union_size_bound_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "is_main": false,
+      "informal_statement": "In particular (a), (b) and (c) are equivalent for every monotone submodular q: 2^T -> [0,infinity).",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.union_gain_iff_of_submodular",
+      "lean_statement_sha256": "6a6d336d529c7fac3a51f4be21f28bfc53f5b466d11f2b9887df22a8ae27ba0d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ShapleyUnionGainReductionSharpConstant.Sanity.union_gain_iff_of_submodular_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "is_main": false,
+      "informal_statement": "The constant 1 is best possible: for every real kappa > 1 there are a finite set T, a monotone q: 2^T -> [0,infinity) satisfying the marginal-sum bound with constant kappa, and integers n >= 3 and 2 <= s <= n-1, such that Delta(f_1) > 0 > Delta(f_2).",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.constant_one_best_possible",
+      "lean_statement_sha256": "2d2c422744a969eba7aa8983f9e1dca27365bdb54b9e306770d4b4553702849a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ShapleyUnionGainReductionSharpConstant.Sanity.constant_one_best_possible_nonvacuous"
+    },
+    {
+      "id": "C6",
+      "is_main": false,
+      "informal_statement": "Let q >= 0 be monotone and let s = n. Then Delta(f) >= 0 for every f in C_n.",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.full_union_gain_nonneg",
+      "lean_statement_sha256": "ff8ebef5d9d62d5f9f649ca71c6a41bd3ad13791bf43566d669e7dd2f305e9cb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ShapleyUnionGainReductionSharpConstant.Sanity.full_union_gain_nonneg_nonvacuous"
+    },
+    {
+      "id": "C7",
+      "is_main": false,
+      "informal_statement": "Let q >= 0 be monotone with the marginal-sum bound with constant 1, and let 2 <= s < n. If Delta(f) >= 0 for every f in C_n and the union of size s, then the same holds for the union of size s+1.",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.safe_union_succ",
+      "lean_statement_sha256": "4c6ff210fa8a18bf1f4c1cbfce6ac0715e722af94c8ca1161d6d68ddf6a038cf",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_succ_nonvacuous"
+    },
+    {
+      "id": "C8",
+      "is_main": false,
+      "informal_statement": "There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let the other players be c ≥ 1 firms, and let q be 1 if at least one firm is present and 0 if none is. This q has nonnegative values, is monotone and submodular, and p_q(t) = 1 - (1 - t)^c. For 2 ≤ s ≤ n and r = n - s the gain for f_1 is c/((r + 1)(r + c + 1)) - sc/(n(n + c)). For every r ≥ 1 it is zero if n = r(r + c + 1) and s = r(r + c).",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+      "lean_statement_sha256": "6074093a9c24db731085e86fd401d7d406eab97e2de7a28d8f4b21eb7d6e765a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ShapleyUnionGainReductionSharpConstant.Sanity.competing_firms_gain_nonvacuous"
+    },
+    {
+      "id": "C9",
+      "is_main": false,
+      "informal_statement": "In the game of C8, Delta(f) >= 0 for every f in C_n if and only if n >= r(r+c+1).",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff",
+      "lean_statement_sha256": "695f27a7ff23ba6f49181f2e64a27761744a54ec9ff5cee47c4466cf5bb2dc98",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ShapleyUnionGainReductionSharpConstant.Sanity.safe_union_competing_firms_iff_nonvacuous"
+    },
+    {
+      "id": "C10",
+      "is_main": false,
+      "informal_statement": "There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let there be 235 other players and q(B) = min(|B|, 20)^2. This q has nonnegative values, is monotone and satisfies the marginal-sum bound with constant 2. For a union of 27 of 30 workers the gain for f_1 is positive and differs from 0.153216 by less than one millionth, and the gain for f_2 is negative and differs from -2.441295 by less than one millionth.",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.explicit_game_two",
+      "lean_statement_sha256": "c74154c8209c83828bfd49841eef92639d73aefe58889606a6ef829673b79627",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable"
+    },
+    {
+      "id": "C11",
+      "is_main": false,
+      "informal_statement": "There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let there be 400 other players and q(B) = min(|B|, 30)^(3/2). This q has nonnegative values, is monotone and satisfies the marginal-sum bound with constant 3/2. For a union of 55 of 60 workers the gain for f_1 is at least 0.349402 and the gain for f_2 is at most -0.205594.",
+      "lean_theorem": "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves",
+      "lean_statement_sha256": "f0be9aa0a8771bc2c5dddf2fa78c90ff930a993ff857e3730c4142037bfeeba3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "kind": "junk_value_api",
+      "justification": "The integrand availability q t * ((1 - t) ^ (n - s) - (s : ℝ) * (1 - t) ^ (n - 1)) is a finite sum of polynomials in t, proved continuous via continuous_availability, so it is IntervalIntegrable on [0, 1] for all T, n, s, q; Mathlib's intervalIntegral non-integrability fallback value 0 never triggers."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "kind": "nat_truncating_sub",
+      "justification": "Every compared theorem invoking IntegralTest (one_function_union_test, union_gain_iff, union_gain_iff_of_submodular) requires 2 ≤ s and s ≤ n (hence n ≥ 2), so neither n - s nor n - 1 truncates."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.IsConcaveTech",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive: the subtractions f (k + 2) - f (k + 1) and f (k + 1) - f k are in ℝ, not ℕ; the natural-number index guards use addition (k + 1 ≤ n and k + 2 ≤ n)."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.availability",
+      "kind": "nat_truncating_sub",
+      "justification": "For every B : Finset T with Fintype T, B.card ≤ Fintype.card T holds unconditionally (Finset.card_le_univ), so Fintype.card T - B.card never truncates."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+      "kind": "division_operator",
+      "justification": "Under the theorem hypotheses 1 ≤ Fintype.card T, 2 ≤ s, and s ≤ n, every denominator ((n - s : ℕ) + 1) * ((n - s : ℕ) + Fintype.card T + 1) and n * (n + Fintype.card T) is strictly positive in ℝ, so real division by zero cannot occur."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.competing_firms_gain",
+      "kind": "nat_truncating_sub",
+      "justification": "The natural-number subtraction n - s is guarded by s ≤ n, and Fintype.card T - B.card inside availability satisfies B.card ≤ Fintype.card T, so neither subtraction truncates."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_three_halves",
+      "kind": "division_operator",
+      "justification": "The explicit division (3 / 2 : ℝ) has nonzero denominator 2, and inside shapley the factorial denominators (60 + 400)! and (6 + 400)! are strictly positive."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.explicit_game_two",
+      "kind": "division_operator",
+      "justification": "The tolerance 1 / 10 ^ 6 has strictly positive denominator 10^6, and inside shapley the factorial denominators (30 + 235)! and (4 + 235)! are strictly positive."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.gain",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive: unionValue n s q f - (s : ℝ) * workerValue n q f is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.one_function_union_test",
+      "kind": "nat_truncating_sub",
+      "justification": "Every occurrence of n - s in one_function_union_test (both directly in (n - s) * (n - s + 1) ≤ s and transitively inside gain and IntegralTest) is guarded by s ≤ n or s < n, and n - 1 is guarded by 2 ≤ s ≤ n."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.safe_union_competing_firms_iff",
+      "kind": "nat_truncating_sub",
+      "justification": "The theorem assumes hsn : s ≤ n, so n - s never truncates."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.shapley",
+      "kind": "division_operator",
+      "justification": "Because shapley takes a player argument i : N, the finite type N is inhabited, so Fintype.card (N ≃ Fin (Fintype.card N)) = (Fintype.card N)! ≥ 1; real division by zero cannot occur."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.shapley",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive: v (insert i (before σ i)) - v (before σ i) is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.unionValue",
+      "kind": "nat_truncating_sub",
+      "justification": "Every compared theorem that invokes unionValue (via gain) assumes s ≤ n, s < n, or s + 1 ≤ n, or instantiates concrete parameters with s ≤ n (explicit_game_two, explicit_game_three_halves), so n - s never truncates in any theorem statement."
+    },
+    {
+      "declaration": "ShapleyUnionGainReductionSharpConstant.union_size_bound",
+      "kind": "nat_truncating_sub",
+      "justification": "The theorem assumes hsn : s < n, so n - s ≥ 1 and never truncates."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.before",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. S. Shapley, A Value for n-Person Games, in Contributions to the Theory of Games, Vol. II, Annals of Mathematics Studies 28, Princeton University Press, pp. 307-317 (1953) (random-order predecessor set); stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a finite type N : Type u, a bijection σ : N ≃ Fin (Fintype.card N), and an element i : N, returns univ.filter fun j => σ j < σ i as a Finset N. The definition itself imposes no further hypotheses on N, σ, or i."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.shapley",
+      "discipline": "econ-finance",
+      "canonical_reference": "L. S. Shapley, A Value for n-Person Games, in Contributions to the Theory of Games, Vol. II, Annals of Mathematics Studies 28, Princeton University Press, pp. 307-317 (1953); stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a finite type N : Type u with decidable equality, a real-valued function v : Finset N → ℝ, and a player i : N, averages v (insert i (before σ i)) - v (before σ i) over all bijections σ : N ≃ Fin (Fintype.card N) by dividing in ℝ by (Fintype.card (N ≃ Fin (Fintype.card N)) : ℝ). Because i : N witnesses that N is nonempty, this denominator is at least 1, so real division by zero cannot occur. The definition itself imposes no hypotheses on v (such as v ∅ = 0)."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.worth",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For types L : Type and T : Type u, a weight function w : L → ℕ, functions q : Finset T → ℝ and f : ℕ → ℝ, and a coalition S : Finset (L ⊕ T), evaluates f (∑ i ∈ S.toLeft, w i) * q S.toRight. The sum type L ⊕ T separates the L and T player sets structurally. Because w has codomain ℕ, its values are nonnegative integers (and may be 0), with no further hypothesis on w; the definition itself imposes no finiteness assumption on L or T and no nonnegativity, monotonicity, or concavity assumptions on q or f."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.workerValue",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a finite type T : Type u with decidable equality, a natural number n, and functions q : Finset T → ℝ and f : ℕ → ℝ, returns shapley (worth (fun _ : Fin n => 1) q f) (Sum.inl ⟨0, h⟩) when h : 0 < n, and returns 0 when n = 0. The definition itself assumes nothing about n, q, or f; compared theorems such as one_function_union_test, union_gain_iff, and full_union_gain_nonneg assume n ≥ 2 (so 0 < n holds), and shapley_worker_eq proves that every element of Fin n has the same value."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.unionValue",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a finite type T : Type u with decidable equality, natural numbers n and s, and functions q : Finset T → ℝ and f : ℕ → ℝ, returns shapley (worth (fun x : Option (Fin (n - s)) => x.elim s fun _ => 1) q f) (Sum.inl none). The definition itself assumes nothing about n, s, q, or f: n - s is Lean's truncated natural subtraction, so Fin (n - s) reduces to Fin 0 when s > n. Compared theorems such as one_function_union_test, union_gain_iff, union_size_bound, full_union_gain_nonneg, and safe_union_succ assume s ≤ n (or s < n), and explicit_game_two and explicit_game_three_halves use concrete values with s < n."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.gain",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a finite type T : Type u with decidable equality, natural numbers n and s, and functions q : Finset T → ℝ and f : ℕ → ℝ, returns unionValue n s q f - (s : ℝ) * workerValue n q f in ℝ. The definition itself assumes nothing about n, s, q, or f, so for n = 0 or s > n it inherits the n = 0 branch of workerValue and truncated natural subtraction in unionValue. Compared theorems such as one_function_union_test, union_gain_iff, union_size_bound, union_gain_iff_of_submodular, constant_one_best_possible, full_union_gain_nonneg, safe_union_succ, competing_firms_gain, and safe_union_competing_firms_iff assume 2 ≤ s ≤ n or n ≥ 2 (with concrete parameters satisfying 2 ≤ s < n in explicit_game_two and explicit_game_three_halves)."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.IsConcaveTech",
+      "discipline": "econ-finance",
+      "canonical_reference": "K. Murota, Discrete Convex Analysis, SIAM Monographs on Discrete Mathematics and Applications 10, Philadelphia (2003), Section 1.1 (discrete concavity via nonincreasing first differences); normalized with f(0) = 0 as C_n in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a natural number n and a function f : ℕ → ℝ, asserts f 0 = 0, ∀ k, k + 1 ≤ n → f k ≤ f (k + 1), and ∀ k, k + 2 ≤ n → f (k + 2) - f (k + 1) ≤ f (k + 1) - f k. The definition itself imposes no lower bound on n and places no constraint on f k for k > n."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.threshold",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For natural numbers m and k, returns ((min k m : ℕ) : ℝ). The definition itself imposes no bound on m or k (for m = 0 it is identically 0); threshold_isConcaveTech assumes 1 ≤ m ≤ n, while compared theorems evaluate threshold 1 and threshold 2."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.IsNonnegMonotone",
+      "discipline": "econ-finance",
+      "canonical_reference": "S. Fujishige, Submodular Functions and Optimization, 2nd ed., Annals of Discrete Mathematics 58, Elsevier (2005), Chapter II (nonnegative monotone set functions); stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a type T : Type u and a function q : Finset T → ℝ, asserts (∀ B, 0 ≤ q B) ∧ (∀ B B', B ⊆ B' → q B ≤ q B'). The definition itself assumes neither Fintype T nor q ∅ = 0."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.MarginalSumBound",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (homogeneous marginal-sum condition without unit-increment normalization, related to self-bounding functions of Boucheron, Lugosi, and Massart and J. Vondrak, A note on concentration of submodular functions, arXiv:1005.2791, Lemma 2.2); stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a type T : Type u with decidable equality, a real number κ, and a function q : Finset T → ℝ, asserts ∀ B : Finset T, ∑ i ∈ B, (q B - q (B.erase i)) ≤ κ * q B, where the empty sum for B = ∅ is 0. The definition itself imposes no bound on κ (such as κ ≥ 1) and assumes neither Fintype T nor nonnegativity or monotonicity of q; theorems such as one_function_union_test, union_gain_iff, union_size_bound, safe_union_succ, and constant_one_best_possible supply κ = 1 or 1 < κ separately."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.IsSubmodular",
+      "discipline": "econ-finance",
+      "canonical_reference": "J. Edmonds, Submodular functions, matroids, and certain polyhedra, in Combinatorial Structures and Their Applications, Gordon and Breach, pp. 69-87 (1970); stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a type T : Type u with decidable equality and a function q : Finset T → ℝ, asserts ∀ B B' : Finset T, q (B ∪ B') + q (B ∩ B') ≤ q B + q B'. The definition itself assumes neither Fintype T nor nonnegativity or monotonicity of q; theorems such as one_function_union_test and union_gain_iff_of_submodular supply nonnegativity and monotonicity separately."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.availability",
+      "discipline": "econ-finance",
+      "canonical_reference": "G. Owen, Multilinear extensions of games, Management Science 18(5), Part 2, pp. P64-P79 (1972) (diagonal restriction of the multilinear extension, called the availability polynomial in this work); stated in the Definitions and Setup section of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a finite type T : Type u, a function q : Finset T → ℝ, and a real number t, computes ∑ B : Finset T, q B * t ^ B.card * (1 - t) ^ (Fintype.card T - B.card) using natural-number powers on ℝ (so 0 ^ 0 = 1). Because B.card ≤ Fintype.card T holds for every B : Finset T, the natural-number subtraction Fintype.card T - B.card never truncates. The definition itself imposes no range restriction on t, allows T to be empty (giving q ∅), and assumes nothing about q."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.IntegralTest",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Theorem part (i), condition (c), of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a finite type T : Type u, natural numbers n and s, and a function q : Finset T → ℝ, asserts 0 ≤ ∫ t in (0 : ℝ)..1, availability q t * ((1 - t) ^ (n - s) - (s : ℝ) * (1 - t) ^ (n - 1)) via Mathlib's intervalIntegral. For every T, n, s, and q, the integrand is a polynomial in t and therefore continuous and interval-integrable on [0, 1]. The definition itself imposes no bounds on n, s, or q: n - s and n - 1 are Lean's truncated natural subtraction (collapsing to 0 if s > n or n = 0). The compared theorems using IntegralTest (one_function_union_test, union_gain_iff, and union_gain_iff_of_submodular) assume 2 ≤ s ≤ n."
+    },
+    {
+      "decl": "ShapleyUnionGainReductionSharpConstant.anyFirm",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the identical competing-firms example of our write-up.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a type T : Type u and a finset B : Finset T, returns 0 if B.card = 0 and 1 otherwise. The definition itself assumes neither Fintype T nor nonemptiness of T; competing_firms_gain and safe_union_competing_firms_iff assume Fintype T and 1 ≤ Fintype.card T."
+    }
+  ]
+}

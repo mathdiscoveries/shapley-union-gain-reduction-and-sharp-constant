@@ -1,0 +1,337 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Single-Threshold Reduction and Sharp Marginal-Sum Threshold for Shapley Union Gains
+  description: 'n identical workers and a finite set T of other players form a game in which k workers and a set B of other players are worth f(k)q(B). Here f is nondecreasing and concave on {0,...,n} with f(0)=0, and q>=0 is monotone. A union replaces s workers, 2<=s<=n, by one player; its gain is its Shapley value minus s times the former value of a worker. Suppose that for every B the losses q(B)-q(B without i), summed over i in B, are at most q(B). Then the gain is nonnegative for all such f exactly when it is for f(k)=min(k,1), and exactly when one explicit integral is nonnegative. For s<n and nonzero q this forces s>=(n-s)(n-s+1). Submodular q satisfy the hypothesis. The bound q(B) cannot be relaxed to κq(B) for any κ>1: some such game has a gain for min(k,1) and a loss for min(k,2). Lean proves the main theorem, its four parts, two corollaries and four examples, 11 compared theorems in all. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/shapley-union-gain-reduction-and-sharp-constant'
+  authors:
+  - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+  - Tyler B. Hughes
+classification:
+  arxiv:
+  - econ.TH
+  - cs.GT
+  msc2020:
+  - 91A12
+  - 91B40
+sources:
+- title: Single-Threshold Reduction and Sharp Marginal-Sum Threshold for Shapley Union Gains
+  authors:
+  - Tyler B. Hughes
+  id: "https://doi.org/10.5281/zenodo.25649050"
+  type: paper
+  location: "https://doi.org/10.5281/zenodo.25649050"
+  relationship: formalizes
+  author_endorsement: participated
+  note: "The companion paper states all 11 compared theorems with proofs, and this package formalizes them. Parts of three of them are in earlier works. `full_union_gain_nonneg` is due to Segal, with a special case in Stole and Zwiebel. The first claim of `union_gain_iff_of_submodular` is due to Vondrák. The case of one firm and two merging workers in `safe_union_competing_firms_iff` is due to Jeon. The searches logged in sources/litsearch.md found no earlier source for the test by f_1 and the integral test in `union_gain_iff`, the bound in `union_size_bound` or the best constant in `constant_one_best_possible`, which together form `one_function_union_test`. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/shapley-union-gain-reduction-and-sharp-constant."
+- title: Collusion, Exclusion, and Inclusion in Random-Order Bargaining
+  authors:
+  - Ilya Segal
+  id: https://doi.org/10.1111/1467-937X.00251
+  type: paper
+  location: Review of Economic Studies 70(2) (2003), 439-460, https://web.stanford.edu/~isegal/collusion.pdf
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: 'Proposition 3 and Section 7.1 already imply that a union of all workers (s = n) does not lose for nondecreasing concave f and monotone q. `full_union_gain_nonneg` is this result, and Lean proves it through the integral formula for the gain and not through the third differences of Segal. For s < n the third difference of f enters and that condition does not decide the question.'
+- title: Shapley Bargaining and Merger Incentives in Network Industries with Essential Facilities
+  authors:
+  - Seonghoon Jeon
+  id: https://doi.org/10.15057/13780
+  type: paper
+  location: Hitotsubashi Journal of Economics 47(2) (2006), 229-248, https://hit-u.repo.nii.ac.jp/record/2037139/files/HJeco0470202290.pdf
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: 'Theorem 4 treats a merger of two operators that face one essential facility, with two or three operators in all. If the operators have equal size and profit is concave, the merger pays there. `safe_union_competing_firms_iff` with one firm and s = 2 contains this case. Lean proves it through the test by f_1 and not by the argument of Jeon.'
+- title: A note on concentration of submodular functions
+  authors:
+  - Jan Vondrák
+  id: https://arxiv.org/abs/1005.2791
+  type: paper
+  location: arXiv:1005.2791
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: 'Lemma 2.2 gives, after rescaling, the marginal-sum bound with constant 1 for nonnegative monotone submodular functions. This is the first claim of `union_gain_iff_of_submodular`. Lean proves it directly, as `marginalSumBound_of_submodular`, and does not use the lemma of Vondrák.'
+- title: The Shapley group value
+  authors:
+  - Ramón Flores
+  - Elisenda Molina
+  - Juan Tejada
+  id: https://arxiv.org/abs/1412.5429
+  type: paper
+  location: arXiv:1412.5429
+  relationship: background
+  author_endorsement: n/a
+  note: Restates the theorem of Segal and a sufficient condition of Derks and Tijs for profitable mergers.
+- title: Organizational Design and Technology Choice under Intrafirm Bargaining
+  authors:
+  - Lars A. Stole
+  - Jeffrey Zwiebel
+  id: https://econpapers.repec.org/RePEc:aea:aecrev:v:86:y:1996:i:1:p:195-222
+  type: paper
+  location: The American Economic Review 86(1) (1996), 195-222
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: 'A union of all employees who face one firm is desirable for them if the technology is concave. This is the case s = n with one indispensable firm. `full_union_gain_nonneg` contains it, with a proof that does not use this article.'
+- title: 'Downstream mergers and producer''s capacity choice: why bake a larger pie when getting a smaller slice?'
+  authors:
+  - João V. Montez
+  id: https://doi.org/10.1111/j.0741-6261.2007.00120.x
+  type: paper
+  location: 'RAND Journal of Economics 38(4) (2007), 948-966'
+  relationship: background
+  author_endorsement: n/a
+  note: 'Mergers of firms that buy from one producer. The text that was read is the working paper.'
+- title: 'Bargaining, mergers, and technology choice in bilaterally oligopolistic industries'
+  authors:
+  - Roman Inderst
+  - Christian Wey
+  id: https://doi.org/10.2307/3087440
+  type: paper
+  location: 'RAND Journal of Economics 34(1) (2003), 1-19'
+  relationship: background
+  author_endorsement: n/a
+  note: 'Mergers on both sides of a market with payoffs given by the Shapley value. Only the abstract was read.'
+- title: 'The role of firm size in bilateral bargaining: a study of the cable television industry'
+  authors:
+  - Tasneem Chipty
+  - Christopher M. Snyder
+  id: https://doi.org/10.1162/003465399558111
+  type: paper
+  location: 'Review of Economics and Statistics 81(2) (1999), 326-340'
+  relationship: background
+  author_endorsement: n/a
+  note: 'A merger of buyers improves their position if the surplus function of the supplier is concave, in a model of separate negotiations. Only the abstract was read.'
+- title: Essays on Heterogeneity in Economic Networks
+  authors:
+  - Malte Cherdron
+  id: https://madoc.bib.uni-mannheim.de/69/
+  type: other
+  location: 'Doctoral dissertation, University of Mannheim (2002), Chapter 4, Bargaining, Mergers, and Heterogeneous Outsiders, with Konrad Stahl'
+  relationship: background
+  author_endorsement: n/a
+  note: 'Computes the effect of a merger of two players on the Shapley value of each of the others by third differences. It has no test for a class of production functions and no bound on the size of a union.'
+- title: Profitability of a merger on networks
+  authors:
+  - Tackseung Jun
+  - Jeong-Yoo Kim
+  id: https://doi.org/10.1111/j.1467-9957.2010.02175.x
+  type: paper
+  location: 'The Manchester School 79(4) (2011), 776-788'
+  relationship: background
+  author_endorsement: n/a
+  note: 'By its abstract, a merger does not pay on cycle-complete networks if the worth depends on sizes only and its third difference is nonnegative. Only the abstract was read.'
+- title: Impact of labour unions on the merger incentive of firms
+  authors:
+  - Hyung Bae
+  id: https://doi.org/10.1080/1351161042000320407
+  type: paper
+  location: 'International Economic Journal 19(1) (2005), 91-94'
+  relationship: background
+  author_endorsement: n/a
+  note: 'By its abstract, it studies how labour unions change the incentive of firms to merge. The players who merge there are firms and not workers. Only the abstract was read.'
+- title: On merge properties of the Shapley value
+  authors:
+  - Jean Derks
+  - Stef Tijs
+  id: https://doi.org/10.1142/S0219198900000214
+  type: paper
+  location: International Game Theory Review 2(4) (2000), 249-257
+  relationship: background
+  author_endorsement: n/a
+  note: 'A sufficient condition for profitable mergers, restated by Flores, Molina and Tejada. Only the abstract was read.'
+- title: 'Merging and splitting in cooperative games: some (im)possibility results'
+  authors:
+  - Peter H. Knudsen
+  - Lars Peter Østerdal
+  id: https://doi.org/10.1007/s00182-012-0337-7
+  type: paper
+  location: International Journal of Game Theory 41(4) (2012), 763-774
+  relationship: background
+  author_endorsement: n/a
+  note: Examples in which mergers gain or lose in Shapley value on convex games. The text that was read is the working paper.
+- title: 'Monopoly, syndicate, and Shapley value: About some conjectures'
+  authors:
+  - Roger Guesnerie
+  id: https://doi.org/10.1016/0022-0531(77)90099-0
+  type: paper
+  location: Journal of Economic Theory 15(2) (1977), 235-251
+  relationship: background
+  author_endorsement: n/a
+  note: Syndicates in large replica economies. The text that was read is the 1976 working paper.
+- title: Shapley value and disadvantageous monopolies
+  authors:
+  - Roy Gardner
+  id: https://doi.org/10.1016/0022-0531(77)90026-6
+  type: paper
+  location: Journal of Economic Theory 16(2) (1977), 513-517
+  relationship: background
+  author_endorsement: n/a
+  note: 'It compares the monopoly of a whole class in a continuum economy with perfect competition. The text that was read is the working paper of 1976.'
+- title: 'Stable syndicates of factor owners and distribution of social output: a Shapley value approach'
+  authors:
+  - Hélène Ferrer
+  - Guillermo Owen
+  - Fabrice Valognes
+  id: https://doi.org/10.1007/s00355-011-0622-6
+  type: paper
+  location: Social Choice and Welfare 39 (2012), 553-565
+  relationship: background
+  author_endorsement: n/a
+  note: Asks when members wish to stay in a syndicate of factor owners. Only the abstract was read.
+- title: Collusion properties of values
+  authors:
+  - Hans Haller
+  id: https://doi.org/10.1007/BF01247318
+  type: paper
+  location: International Journal of Game Theory 23(3) (1994), 261-281
+  relationship: background
+  author_endorsement: n/a
+  note: Agreements between two players, mainly in weighted majority games. Only the abstract was read.
+- title: Individual and Collective Wage Bargaining
+  authors:
+  - Anat Levy
+  - Lloyd S. Shapley
+  id: https://doi.org/10.2307/2527225
+  type: paper
+  location: International Economic Review 38(4) (1997)
+  relationship: background
+  author_endorsement: n/a
+  note: 'One employer and unions that face a continuum of workers. Only the abstract was read.'
+- title: Ownership and the Production Function
+  authors:
+  - Lloyd S. Shapley
+  - Martin Shubik
+  id: https://doi.org/10.2307/1879674
+  type: paper
+  location: The Quarterly Journal of Economics 81(1) (1967), 88-111, https://cowles.yale.edu/sites/default/files/2022-08/d0167.pdf
+  relationship: background
+  author_endorsement: n/a
+  note: Values of production games with a landowner and laborers. The text that was read is Cowles Foundation Discussion Paper No. 167 (1964).
+- title: 'The value of being indispensable: a cooperative approach to bargaining with a continuum of players'
+  authors:
+  - Martin Stancsics
+  id: https://github.com/stanmart/phd-thesis
+  type: paper
+  location: PhD thesis chapter, University of Zurich (2024)
+  relationship: background
+  author_endorsement: n/a
+  note: Limit values for large players who face a growing fringe. No fringe players are merged.
+- title: Collusive agreements in a cooperative setting
+  authors:
+  - Paolo Di Giannatale
+  id: https://hdl.handle.net/11565/4053460
+  type: paper
+  location: PhD thesis (2009), https://iris.unibocconi.it/bitstream/11565/4053460/1/1017060.pdf
+  relationship: background
+  author_endorsement: n/a
+  note: Contracts between two players under random-order values.
+- title: 'The proportional Shapley value and applications'
+  authors:
+  - S. Béal
+  - S. Ferrières
+  - E. Rémila
+  - P. Solal
+  id: https://doi.org/10.1016/j.geb.2017.08.010
+  type: paper
+  location: 'Games and Economic Behavior 108 (2018), 93-112'
+  relationship: background
+  author_endorsement: n/a
+  note: 'A Shapley formula for a land production economy. Mergers are not studied.'
+- title: 'A value for n-person games'
+  authors:
+  - Lloyd S. Shapley
+  id: https://doi.org/10.1515/9781400881970-018
+  type: paper
+  location: 'Contributions to the Theory of Games II, Annals of Mathematics Studies 28 (1953), 307-318'
+  relationship: background
+  author_endorsement: n/a
+  note: 'The origin of the Shapley value.'
+- title: 'Multilinear extensions of games'
+  authors:
+  - Guillermo Owen
+  id: https://doi.org/10.1287/mnsc.18.5.64
+  type: paper
+  location: 'Management Science 18(5) (1972), 64-79'
+  relationship: background
+  author_endorsement: n/a
+  note: 'The polynomial p_q is the multilinear extension on the diagonal. Only the abstract was read.'
+- title: A Structural Theory of Cooperative Games with Nonlinear Returns
+  authors:
+  - R. Olfati-Saber
+  id: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7317258
+  type: paper
+  location: SSRN 7317258 (2026)
+  relationship: background
+  author_endorsement: n/a
+  note: Could not be opened. Whether its theorems touch the case studied here remains unchecked.
+lean:
+  version: leanprover/lean4:v4.35.0
+  mathlib_version: v4.35.0
+  target: ShapleyUnionGainReductionSharpConstant
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: ShapleyUnionGainReductionSharpConstant/Verify.lean
+  sanity_file: ShapleyUnionGainReductionSharpConstant/Sanity.lean
+verification:
+  status: verified
+  compared_theorems: 11
+  exact_claims: 11
+  total_claims: 11
+  sorry_count: 0
+  native_decide_count: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  human_refereed: false
+  disclosure: Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+related_formalizations: []
+status:
+  scope: All 11 compared theorems, without an external hypothesis. They are the main theorem, its four parts, two corollaries and four examples.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Lean 4 and Mathlib
+    tool_setup: AI systems wrote the Lean statements and proofs. Lean checks the proofs and reports the axioms of the library theorems.
+    prompting_notes: All statements were written before the proofs.
+  spend_usd: not tracked
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+fidelity:
+  divergences: The statements follow the source. The Shapley value is defined as the average of marginal contributions over all orders of arrival. The function f is defined on all natural numbers, with conditions only on {0, ..., n}, and its other values never enter the games. The proof of the sharpness part uses an explicit family of games in place of the limits of the written proof; sources/lean-proof.md describes it.
+review:
+  status: unchecked
+  reviewers: []
+alignment:
+  namespace: ShapleyUnionGainReductionSharpConstant
+  theorems:
+  - name: one_function_union_test
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let 2 ≤ s ≤ n. If q satisfies the marginal-sum bound with constant 1, the gain is nonnegative for every f in C_n exactly when it is nonnegative for f_1, and exactly when the integral test holds. If moreover q is not identically zero and s < n, a nonnegative gain for f_1 implies (n - s)(n - s + 1) ≤ s. The two equivalences hold in particular for every submodular q. For every real κ > 1 there are a finite set of other players, a function q that satisfies the marginal-sum bound with constant κ, and n ≥ 3 and 2 ≤ s ≤ n - 1, for which the gain is positive for f_1 and negative for f_2.
+  - name: union_gain_iff
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let 2 ≤ s ≤ n, and let q satisfy the marginal-sum bound with constant 1. The gain is nonnegative for every f in C_n exactly when it is nonnegative for f_1, and this holds exactly when the integral test holds.
+  - name: union_size_bound
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let 2 ≤ s < n, and let q satisfy the marginal-sum bound with constant 1 and not be identically zero. If the gain for f_1 is nonnegative, then (n - s)(n - s + 1) ≤ s.
+  - name: union_gain_iff_of_submodular
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let 2 ≤ s ≤ n, and let q be submodular. Then q satisfies the marginal-sum bound with constant 1, the gain is nonnegative for every f in C_n exactly when it is nonnegative for f_1, and this holds exactly when the integral test holds.
+  - name: constant_one_best_possible
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. For every real κ > 1 there are a finite set of other players, a function q that satisfies the marginal-sum bound with constant κ, and n ≥ 3 and 2 ≤ s ≤ n - 1, for which the gain is positive for f_1 and negative for f_2.
+  - name: full_union_gain_nonneg
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let all workers unite, so s = n, with n ≥ 2. The gain is nonnegative for every f in C_n. The marginal-sum bound is not assumed.
+  - name: safe_union_succ
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let q satisfy the marginal-sum bound with constant 1, and let 2 ≤ s < n. If the gain of a union of s workers is nonnegative for every f in C_n, then the gain of a union of s + 1 workers is nonnegative for every f in C_n.
+  - name: competing_firms_gain
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let the other players be c ≥ 1 firms, and let q be 1 if at least one firm is present and 0 if none is. This q has nonnegative values, is monotone and submodular, and p_q(t) = 1 - (1 - t)^c. For 2 ≤ s ≤ n and r = n - s the gain for f_1 is c/((r + 1)(r + c + 1)) - sc/(n(n + c)). For every r ≥ 1 it is zero if n = r(r + c + 1) and s = r(r + c).
+  - name: safe_union_competing_firms_iff
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let the other players be c ≥ 1 firms, and let q be 1 if at least one firm is present and 0 if none is. For 2 ≤ s ≤ n and r = n - s the gain is nonnegative for every f in C_n exactly when r(r + c + 1) ≤ n.
+  - name: explicit_game_two
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let there be 235 other players and q(B) = min(|B|, 20)^2. This q has nonnegative values, is monotone and satisfies the marginal-sum bound with constant 2. For a union of 27 of 30 workers the gain for f_1 is positive and differs from 0.153216 by less than one millionth, and the gain for f_2 is negative and differs from -2.441295 by less than one millionth.
+  - name: explicit_game_three_halves
+    informal: There are n identical workers and a finite set T, possibly empty, of other players. A coalition with k workers and the set B of other players is worth f(k) q(B), where q has nonnegative values and is monotone. Every player is paid the Shapley value. C_n is the set of functions f with f(0) = 0 that are nondecreasing and concave on {0, ..., n}, and f_m(k) = min(k, m). A union of s workers replaces them by one player who brings s workers, and its gain is its Shapley value minus s times the former value of one worker. The marginal-sum bound with constant κ says that for every subset B of T the sum over i in B of q(B) - q(B without i) is at most κ q(B). With p_q(t) the sum over all subsets B of T of q(B) t^|B| (1 - t)^(|T| - |B|), the integral test says that the integral over [0, 1] of p_q(t) ((1 - t)^(n - s) - s (1 - t)^(n - 1)) is at least 0. Let there be 400 other players and q(B) = min(|B|, 30)^(3/2). This q has nonnegative values, is monotone and satisfies the marginal-sum bound with constant 3/2. For a union of 55 of 60 workers the gain for f_1 is at least 0.349402 and the gain for f_2 is at most -0.205594.

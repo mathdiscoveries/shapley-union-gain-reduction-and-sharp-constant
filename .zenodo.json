@@ -1,0 +1,166 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Single-Threshold Reduction and Sharp Marginal-Sum Threshold for Shapley Union Gains",
+  "description": "n identical workers and a finite set T of other players form a game in which k workers and a set B of other players are worth f(k)q(B). Here f is nondecreasing and concave on {0,...,n} with f(0)=0, and q>=0 is monotone. A union replaces s workers, 2<=s<=n, by one player; its gain is its Shapley value minus s times the former value of a worker. Suppose that for every B the losses q(B)-q(B without i), summed over i in B, are at most q(B). Then the gain is nonnegative for all such f exactly when it is for f(k)=min(k,1), and exactly when one explicit integral is nonnegative. For s<n and nonzero q this forces s>=(n-s)(n-s+1). Submodular q satisfy the hypothesis. The bound q(B) cannot be relaxed to κq(B) for any κ>1: some such game has a gain for min(k,1) and a loss for min(k,2). Lean proves the main theorem, its four parts, two corollaries and four examples, 11 compared theorems in all. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/shapley-union-gain-reduction-and-sharp-constant",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "cooperative games",
+    "Shapley value",
+    "mergers",
+    "labor unions",
+    "submodular functions",
+    "econ.TH",
+    "cs.GT",
+    "MSC 2020: 91A12",
+    "MSC 2020: 91B40"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25649050",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/shapley-union-gain-reduction-and-sharp-constant",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1111/1467-937X.00251",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.15057/13780",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1005.2791",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1412.5429",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://econpapers.repec.org/RePEc:aea:aecrev:v:86:y:1996:i:1:p:195-222",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1142/S0219198900000214",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00182-012-0337-7",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0022-0531(77)90099-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0022-0531(77)90026-6",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00355-011-0622-6",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01247318",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2527225",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/1879674",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/stanmart/phd-thesis",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hdl.handle.net/11565/4053460",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7317258",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1111/j.0741-6261.2007.00120.x",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/3087440",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1162/003465399558111",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.geb.2017.08.010",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9781400881970-018",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/mnsc.18.5.64",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://madoc.bib.uni-mannheim.de/69/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1111/j.1467-9957.2010.02175.x",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1080/1351161042000320407",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

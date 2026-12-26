@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "squares, one worker",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "squares, two workers",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "squares, constant",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "power 3/2, one worker",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "power 3/2, two workers",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "formula for competing firms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "safe unions with competing firms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "outsiders among 100 workers",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "identity for the limits",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {}
+}

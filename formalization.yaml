@@ -24,7 +24,7 @@ sources:
   location: "https://doi.org/10.5281/zenodo.25649050"
   relationship: formalizes
   author_endorsement: participated
-  note: "The companion paper states all 11 compared theorems with proofs, and this package formalizes them. Parts of three of them are in earlier works. `full_union_gain_nonneg` is due to Segal, with a special case in Stole and Zwiebel. The first claim of `union_gain_iff_of_submodular` is due to Vondrák. The case of one firm and two merging workers in `safe_union_competing_firms_iff` is due to Jeon. The searches logged in sources/litsearch.md found no earlier source for the test by f_1 and the integral test in `union_gain_iff`, the bound in `union_size_bound` or the best constant in `constant_one_best_possible`, which together form `one_function_union_test`. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/shapley-union-gain-reduction-and-sharp-constant."
+  note: "The companion paper states all 11 compared theorems with proofs, and this package formalizes them. Parts of three of them are in earlier works. `full_union_gain_nonneg` is due to Segal, with a special case in Stole and Zwiebel. The first claim of `union_gain_iff_of_submodular` is due to Vondrák. That two merging workers among at most three do not lose with one firm, a case of `safe_union_competing_firms_iff`, is due to Jeon. The searches logged in sources/litsearch.md found no earlier source for the test by f_1 and the integral test in `union_gain_iff`, the bound in `union_size_bound` or the best constant in `constant_one_best_possible`, which together form `one_function_union_test`. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/shapley-union-gain-reduction-and-sharp-constant."
 - title: Collusion, Exclusion, and Inclusion in Random-Order Bargaining
   authors:
   - Ilya Segal
@@ -42,7 +42,7 @@ sources:
   location: Hitotsubashi Journal of Economics 47(2) (2006), 229-248, https://hit-u.repo.nii.ac.jp/record/2037139/files/HJeco0470202290.pdf
   relationship: independently-proves
   author_endorsement: n/a
-  note: 'Theorem 4 treats a merger of two operators that face one essential facility, with two or three operators in all. If the operators have equal size and profit is concave, the merger pays there. `safe_union_competing_firms_iff` with one firm and s = 2 contains this case. Lean proves it through the test by f_1 and not by the argument of Jeon.'
+  note: 'Theorem 4 treats a merger of two operators that face one essential facility, with two or three operators in all. If the operators have equal size and profit is concave, the merger does not lose there, and it gains if profit is strictly concave. `safe_union_competing_firms_iff` with one firm and s = 2 contains this case. Lean proves it through the test by f_1 and not by the argument of Jeon.'
 - title: A note on concentration of submodular functions
   authors:
   - Jan Vondrák
@@ -51,7 +51,7 @@ sources:
   location: arXiv:1005.2791
   relationship: independently-proves
   author_endorsement: n/a
-  note: 'Lemma 2.2 gives, after rescaling, the marginal-sum bound with constant 1 for nonnegative monotone submodular functions. This is the first claim of `union_gain_iff_of_submodular`. Lean proves it directly, as `marginalSumBound_of_submodular`, and does not use the lemma of Vondrák.'
+  note: 'Applied to a multiple of q - q(∅), Lemma 2.2 gives the marginal-sum bound with constant 1 for nonnegative monotone submodular functions q. This is the first claim of `union_gain_iff_of_submodular`. Lean proves it directly, as `marginalSumBound_of_submodular`, and does not use the lemma of Vondrák.'
 - title: The Shapley group value
   authors:
   - Ramón Flores
@@ -81,7 +81,7 @@ sources:
   location: 'RAND Journal of Economics 38(4) (2007), 948-966'
   relationship: background
   author_endorsement: n/a
-  note: 'Mergers of firms that buy from one producer. The text that was read is the working paper.'
+  note: 'Mergers of firms that buy from one producer. By Proposition 2 the share of the producer falls under integration if its capacity is too small to supply all firms fully. If the capacity suffices, the share stays the same. The text that was read is the working paper.'
 - title: 'Bargaining, mergers, and technology choice in bilaterally oligopolistic industries'
   authors:
   - Roman Inderst
@@ -120,7 +120,7 @@ sources:
   location: 'The Manchester School 79(4) (2011), 776-788'
   relationship: background
   author_endorsement: n/a
-  note: 'By its abstract, a merger does not pay on cycle-complete networks if the worth depends on sizes only and its third difference is nonnegative. Only the abstract was read.'
+  note: 'Gives conditions under which no group of players on a network gains from a merger. They concern the shape of the network and third differences of the worth. Only the abstract was read, and the exact conditions are not known to us.'
 - title: Impact of labour unions on the merger incentive of firms
   authors:
   - Hyung Bae
@@ -222,7 +222,7 @@ sources:
   - Paolo Di Giannatale
   id: https://hdl.handle.net/11565/4053460
   type: paper
-  location: PhD thesis (2009), https://iris.unibocconi.it/bitstream/11565/4053460/1/1017060.pdf
+  location: PhD thesis, Università Bocconi (2009), https://iris.unibocconi.it/bitstream/11565/4053460/1/1017060.pdf
   relationship: background
   author_endorsement: n/a
   note: Contracts between two players under random-order values.

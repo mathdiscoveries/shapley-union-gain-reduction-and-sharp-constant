@@ -4,8 +4,9 @@
 
 The library proves all 11 compared theorems. They are the main theorem, its four parts, two corollaries
 and four theorems about examples, so they are not 11 independent results. The proofs use only the axioms `propext`, `Classical.choice`
-and `Quot.sound`. There is no `sorry` outside `Challenge.lean` and no `native_decide`. The two explicit
-games are evaluated by the Lean kernel with exact rational arithmetic.
+and `Quot.sound`. There is no `sorry` outside `Challenge.lean` and no `native_decide`. For the two explicit
+games, the Lean kernel uses exact rational arithmetic to evaluate the gain sums for `κ = 2` and
+to check bounds on the gains for `κ = 3/2`.
 
 | # | Compared theorem | Role | Status | Module |
 |---|---|---|---|---|

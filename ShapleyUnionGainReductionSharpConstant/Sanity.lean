@@ -170,7 +170,7 @@ theorem worth_all :
   rw [worth, h1, anyFirm, h2]
   norm_num [threshold]
 
-/-- Workers without a firm are worth nothing. -/
+/-- This test rules out a worth of `2` for the two workers when the firm is absent. -/
 theorem worth_no_firm :
     worth (fun _ : Fin 2 => 1) (anyFirm : Finset (Fin 1) → ℝ) (threshold 2) {Sum.inl 0, Sum.inl 1} ≠
       2 := by

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "econ-finance",
-  "sources_sha256": "a65df2226b3996d2142977097eeb7fe4cc5d835c79bd831577368f6fe4b048f3",
+  "sources_sha256": "0a03c8e6baa7dc6aeb19f5e220f51b49841cc3b02e781ac2ad451850cd781bb3",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
@@ -9,7 +9,7 @@
     "specification_definitions": 14,
     "compared_theorems": 11,
     "supporting": 129,
-    "note": "ShapleyUnionGainReductionSharpConstant/Verify.lean queries #print axioms on all 140 theorems in the library: 11 compared theorems in Challenge.lean/Main.lean, 87 supporting proof theorems across the library modules, and 42 witness and behavioral theorems in Sanity.lean (all strictly within propext, Classical.choice, and Quot.sound). The 24 definitions (14 specification definitions in Challenge.lean/Defs.lean and 10 internal proof definitions, plus the compiler-generated auxiliary sharpMoment._proof_1) do not have standalone #print axioms queries, though every axiom entering a theorem proof through them is transitively checked."
+    "note": "ShapleyUnionGainReductionSharpConstant/Verify.lean runs #print axioms on 140 declarations: the 11 library theorems that prove the statements compared in Challenge.lean and 129 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
   },
   "claims": [
     {
@@ -335,5 +335,6 @@
       "fidelity": "exact",
       "notes": "For a type T : Type u and a finset B : Finset T, returns 0 if B.card = 0 and 1 otherwise. The definition itself assumes neither Fintype T nor nonemptiness of T; competing_firms_gain and safe_union_competing_firms_iff assume Fintype T and 1 ≤ Fintype.card T."
     }
-  ]
+  ],
+  "shipped_source_files": 14
 }

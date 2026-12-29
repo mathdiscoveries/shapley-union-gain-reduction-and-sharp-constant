@@ -42,7 +42,7 @@ sources:
   location: Hitotsubashi Journal of Economics 47(2) (2006), 229-248, https://hit-u.repo.nii.ac.jp/record/2037139/files/HJeco0470202290.pdf
   relationship: independently-proves
   author_endorsement: n/a
-  note: 'Theorem 4 treats a merger of two operators that face one essential facility, with two or three operators in all. If the operators have equal size and profit is concave, the merger does not lose there, and it gains if profit is strictly concave. `safe_union_competing_firms_iff` with one firm and s = 2 contains this case. Lean proves it through the test by f_1 and not by the argument of Jeon.'
+  note: 'Theorem 4 treats two merging operators facing one essential facility, with two or three operators in all. For operators of equal size, Jeon gives a strict gain under strict concavity of profit. With one firm (`q = anyFirm`), `s = 2` and `n = 2` or `3`, `safe_union_competing_firms_iff` independently gives `Δ(f) ≥ 0` for every `f` in `C_n` through the test by `f_1`. The strict inequality lies outside the Lean statement.'
 - title: A note on concentration of submodular functions
   authors:
   - Jan Vondrák
@@ -304,7 +304,7 @@ automation:
     tool_setup: AI systems wrote the Lean statements and proofs. Lean checks the proofs and reports the axioms of the library theorems.
     prompting_notes: All statements were written before the proofs.
   spend_usd: not tracked
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: The statements follow the source. The Shapley value is defined as the average of marginal contributions over all orders of arrival. The function f is defined on all natural numbers, with conditions only on {0, ..., n}, and its other values never enter the games. The proof of the sharpness part uses an explicit family of games in place of the limits of the written proof; sources/lean-proof.md describes it.
 review:

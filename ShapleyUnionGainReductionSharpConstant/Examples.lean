@@ -13,9 +13,11 @@ public import ShapleyUnionGainReductionSharpConstant.SmallGames
 /-!
 # The examples
 
-Identical competing firms, and the two explicit games for `κ = 2` and `κ = 3 / 2`. For a function `q` of the
-number of other players the gains for `f_1` and `f_2` are linear in the values of `q`, with rational
-coefficients `coefOne` and `coefTwo` (`gain_one_card`, `gain_two_card`). For `q(B) = min(|B|, 20)^2` the
+Identical competing firms, and the two explicit games for `κ = 2` and `κ = 3 / 2`. Suppose
+`q(B) = φ(|B|)` for a real-valued function `φ` on the natural numbers. For `1 ≤ s < n`,
+`gain_one_card` expresses the gain for `f_1` as a linear combination of the values of `φ` with
+rational coefficients `coefOne`. For `2 ≤ s < n`, `gain_two_card` does the same for `f_2` with
+rational coefficients `coefTwo`. For `q(B) = min(|B|, 20)^2` the
 gains are therefore rational numbers, which the kernel evaluates. For `q(B) = min(|B|, 30)^(3/2)` the
 values of `q` are first enclosed between decimals with ten digits after the point.
 -/

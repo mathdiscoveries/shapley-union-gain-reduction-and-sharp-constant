@@ -1,4 +1,5 @@
-"""Exact gains of a union in the games of the paper.
+"""Gains of a union in the games of the paper: exact rational values,
+except for the exponent 3/2, where rational bounds are proved.
 
 The function q depends only on the number j of other players and is given
 as the list of its values. All comparisons use rational arithmetic.

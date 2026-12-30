@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: Single-Threshold Reduction and Sharp Marginal-Sum Threshold for Shapley Union Gains
+  name: "Shapley Union-Gain Reduction and Sharp Constant"
   description: 'n identical workers and a finite set T of other players form a game in which k workers and a set B of other players are worth f(k)q(B). Here f is nondecreasing and concave on {0,...,n} with f(0)=0, and q>=0 is monotone. A union replaces s workers, 2<=s<=n, by one player; its gain is its Shapley value minus s times the former value of a worker. Suppose that for every B the losses q(B)-q(B without i), summed over i in B, are at most q(B). Then the gain is nonnegative for all such f exactly when it is for f(k)=min(k,1), and exactly when one explicit integral is nonnegative. For s<n and nonzero q this forces s>=(n-s)(n-s+1). Submodular q satisfy the hypothesis. The bound q(B) cannot be relaxed to κq(B) for any κ>1: some such game has a gain for min(k,1) and a loss for min(k,2). Lean proves the main theorem, its four parts, two corollaries and four examples, 11 compared theorems in all. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/shapley-union-gain-reduction-and-sharp-constant'
   authors:
   - Tyler B. Hughes
@@ -16,7 +16,7 @@ classification:
   - 91A12
   - 91B40
 sources:
-- title: Single-Threshold Reduction and Sharp Marginal-Sum Threshold for Shapley Union Gains
+- title: "Shapley Union-Gain Reduction and Sharp Constant"
   authors:
   - Tyler B. Hughes
   id: "https://doi.org/10.5281/zenodo.25649050"

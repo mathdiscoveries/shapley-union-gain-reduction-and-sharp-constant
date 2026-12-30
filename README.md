@@ -1,4 +1,4 @@
-# Single-Threshold Reduction and Sharp Marginal-Sum Threshold for Shapley Union Gains (Lean 4)
+# Shapley Union-Gain Reduction and Sharp Constant (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 

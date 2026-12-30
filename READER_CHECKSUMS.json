@@ -311,6 +311,14 @@
       "reader_sha256": "b72812e65b4a4f19d47627af121d04861c70c1ef0798d135cda3c975c38c3eb9",
       "reader_lines": 127,
       "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "3d9e2c47b6123f8d2592bdcc1ef436d55a90345b834c0254a2abceaa76dba530",
+      "source_lines": 243,
+      "reader_sha256": "8364d2ca0a53f0917dc49fdc06f1e40ba2079a5359bc66494508f9197cf599e0",
+      "reader_lines": 245,
+      "summary": "standalone reader metadata export"
     }
   ]
 }

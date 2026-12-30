@@ -1,5 +1,7 @@
 # Proof
 
+> This package omits the external script described here.
+
 Throughout, set $\tau = |T| \ge 0$ and $r = n - s \in \{0, 1, \dots, n - 2\}$, and adopt the standard polynomial convention $0^0 = 1$ in the availability polynomial $p_q(t) = \sum_{B \subseteq T} q(B)\, t^{|B|}(1-t)^{\tau - |B|}$ on $[0, 1]$ (in particular, if $T = \emptyset$, then $p_q(t) = q(\emptyset)$ is constant).
 
 ---
@@ -34,6 +36,8 @@ We now specialize $f$:
 2. For $f_n(k) = k$: $f_n(k+1) - f_n(k) = 1$ and $f_n(j+s) - f_n(j) = s$. Since $\sum_{k=0}^{n-1} \binom{n-1}{k} t^k (1-t)^{n-1-k} = 1 = \sum_{j=0}^{r} \binom{r}{j} t^j (1-t)^{r-j}$, we have $W(f_n) = \int_0^1 p_q(t)\, dt$ and $U(f_n) = s \int_0^1 p_q(t)\, dt$, so $\Delta(f_n) = 0$.
 3. For $f_2(k) = \min(k, 2)$ when $n \ge 3$ and $r \ge 1$ ($s \ge 2$): $f_2(k+1) - f_2(k) = \mathbf{1}_{k \in \{0, 1\}}$ (both indices lie in $\{0, \dots, n - 1\}$ since $n - 1 \ge 2$), while $f_2(j+s) - f_2(j)$ equals $2$ for $j = 0$, $1$ for $j = 1$, and $0$ for $j \ge 2$ (both $j = 0$ and $j = 1$ lie in $\{0, \dots, r\}$ since $r \ge 1$). Substituting into $W(f_2)$ and $U(f_2)$ gives the stated integral formula for $\Delta(f_2)$. $\square$
 
+*Numerical illustration.* The external script compares the formulas for $W(f)$ and $U(f)$ with direct sums over coalitions, in exact rational arithmetic. For each pair $(n, |T|)$ with $2 \le n \le 7$ and $n + |T| \le 7$ it draws one nonnegative function $q$ that is monotone and possibly asymmetric, and it uses every $s \in \{2, \dots, n\}$. The functions $f$ are $f_1$, $f_2$, $f_n$ and one function in $C_n$ with randomly drawn nonincreasing increments, in which ties may occur. For $n + |T| \le 6$ it also averages over all arrival orders for the last of these functions. These are finitely many examples, and the proof of Lemma 1 does not depend on them.
+
 ---
 
 ## Proof of Part (i)
@@ -63,11 +67,11 @@ We have:
 
 In particular, $b_{k+1} - b_k \le \dfrac{b_k}{k+1} \le b_0$ for every $0 \le k \le n - 2$.
 
-*Proof.* Nonnegativity of $a_j$ and $b_k$ is immediate from $q \ge 0$. For any integer $d \ge 1$ and $0 \le k \le d - 1$, set $c_{d,k} := \int_0^1 p_q(t) \binom{d}{k} t^k (1 - t)^{d - k}\, dt$. Integrate $\int_0^1 p_q'(t) t^{k+1}(1-t)^{d-k}\, dt$ by parts. Since $k + 1 \ge 1$ and $d - k \ge 1$, the boundary term $\bigl[p_q(t) t^{k+1}(1-t)^{d-k}\bigr]_0^1$ vanishes, leaving
+*Proof.* For any integers $d \ge 0$ and $0 \le k \le d$, set $c_{d,k} := \int_0^1 p_q(t) \binom{d}{k} t^k (1 - t)^{d - k}\, dt$, so that $a_j = c_{r,j}$ for $0 \le j \le r$ and $b_k = c_{n-1,k}$ for $0 \le k \le n - 1$. Since $q \ge 0$ gives $p_q \ge 0$ on $[0, 1]$, all these numbers are nonnegative; in particular $a_0 \ge 0$ and $b_0 \ge 0$. Now let $d \ge 1$ and $0 \le k < d$, so that both $c_{d,k}$ and $c_{d,k+1}$ are defined. Integrate $\int_0^1 p_q'(t) t^{k+1}(1-t)^{d-k}\, dt$ by parts. Since $k + 1 \ge 1$ and $d - k \ge 1$, the boundary term $\bigl[p_q(t) t^{k+1}(1-t)^{d-k}\bigr]_0^1$ vanishes, leaving
 $$\int_0^1 p_q'(t) t^{k+1}(1-t)^{d-k}\, dt = -(k+1)\int_0^1 p_q(t) t^k(1-t)^{d-k}\, dt + (d-k)\int_0^1 p_q(t) t^{k+1}(1-t)^{d-k-1}\, dt.$$
 Multiplying both sides by $\dfrac{d!}{(k+1)!(d-k)!}$ yields
 $$c_{d,k+1} - c_{d,k} = \frac{d!}{(k+1)!(d-k)!} \int_0^1 p_q'(t) t^{k+1}(1-t)^{d-k}\, dt \ge 0$$
-by Lemma 2. Taking $d = r$ (when $r \ge 1$; for $r = 0$, item 1 is vacuous) gives item 1, and taking $d = n - 1 \ge 1$ gives item 2.
+by Lemma 2. Taking $d = r$ when $r \ge 1$ gives the adjacent comparisons $a_j \le a_{j+1}$ for $0 \le j < r$, which together with $a_0 \ge 0$ prove item 1. For $r = 0$ only the adjacent comparisons are vacuous, and item 1 is the single inequality $0 \le a_0 = \int_0^1 p_q(t)\, dt$, which holds because $p_q \ge 0$. Taking $d = n - 1 \ge 1$ gives $b_k \le b_{k+1}$ for $0 \le k \le n - 2$, which together with $b_0 \ge 0$ proves item 2.
 
 For item 3, set $d = n - 1 \ge 1$ and $0 \le k \le n - 2$, and subtract $\int_0^1 p_q(t) t^k(1-t)^{n-1-k}\, dt$ from the integration-by-parts identity above:
 $$\int_0^1 \bigl[t p_q'(t) - p_q(t)\bigr] t^k(1-t)^{n-1-k}\, dt = -(k+2)\int_0^1 p_q(t) t^k(1-t)^{n-1-k}\, dt + (n-1-k)\int_0^1 p_q(t) t^{k+1}(1-t)^{n-2-k}\, dt.$$
